@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { DataGrid } from '@mui/x-data-grid';
 import { useState } from 'react';
-import { collection, deleteDoc, doc, getDocs, onSnapshot } from 'firebase/firestore';
+import { collection, deleteDoc, doc, onSnapshot } from 'firebase/firestore';
 import { db } from '@lib/firebase.config';
 import { useEffect } from 'react';
 
@@ -47,7 +47,7 @@ const TableBook = () => {
     {
       field: "action",
       headerName: "Action",
-      width: 170,
+      width: 150,
       renderCell: (params) => {
         return (
           <div className='self-center flex items-center gap-2 font-bold'>
@@ -68,7 +68,7 @@ const TableBook = () => {
       <div className="" >
         <DataGrid 
           rows={data}
-          sx={{ width: { xs:320, sm:600, md:700, lg:910, xl:910,} }}
+          sx={{ width: { xs:320, sm:600, md:700, lg:920, xl:920,} }}
           columns={userColumns.concat(actionColumn)}
           initialState={{
             pagination: {
