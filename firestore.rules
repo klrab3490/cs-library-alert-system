@@ -70,5 +70,11 @@ service cloud.firestore {
       allow read: if isSelf(uid) || isAdmin();
       allow write: if isSelf(uid);
     }
+
+    // Borrow and return log: { events[{ type, bookId, title, author, at }] }
+    match /History/{uid} {
+      allow read: if isSelf(uid) || isAdmin();
+      allow write: if isSelf(uid);
+    }
   }
 }

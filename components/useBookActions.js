@@ -5,6 +5,7 @@ import {
     addToWishlist,
     borrowBook,
     errorMessage,
+    logHistory,
     removeFromWishlist,
     returnBook,
     useCurrentUser,
@@ -21,11 +22,12 @@ export default function useBookActions() {
     const wishlist = useShelf("Wishlist", uid);
     const [pending, setPending] = useState(null);
 
-    const act = (bookId, fn, done) => async () => {
+    const act = (bookId, fn, done, log) => async () => {
         if (!uid) return;
         setPending(bookId);
         try {
             await fn(uid, bookId);
+            if (log) logHistory(uid, log.type, log.book);
             toast(done);
         } catch (err) {
             toast(errorMessage(err), "error");
@@ -40,14 +42,14 @@ export default function useBookActions() {
         wishlistIds: wishlist.ids,
         loading: borrowed.loading || wishlist.loading,
         pending,
-        borrow: (book) => act(book.id, borrowBook, `Borrowed “${book.book}”`)(),
-        giveBack: (book) => act(book.id, returnBook, `Returned “${book.book}”`)(),
+        borrow: (book) => act(book.id, borrowBook, `Borrowed “${book.book}”`, { type: "borrow", book })(),
+        giveBack: (book) => act(book.id, returnBook, `Returned “${book.book}”`, { type: "return", book })(),
         save: (book) => act(book.id, addToWishlist, `Saved “${book.book}” to your wishlist`)(),
         unsave: (book) => act(book.id, removeFromWishlist, `Removed “${book.book}” from your wishlist`)(),
         borrowFromWishlist: (book) =>
             act(book.id, async (u, id) => {
                 await borrowBook(u, id);
                 await removeFromWishlist(u, id);
-            }, `Borrowed “${book.book}”`)(),
+            }, `Borrowed “${book.book}”`, { type: "borrow", book })(),
     };
 }
