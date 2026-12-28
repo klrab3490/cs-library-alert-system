@@ -29,7 +29,7 @@ const RegisterPage = () => {
                 usertype: "User",
                 timeStamp: serverTimestamp(),
             });
-            router.push("/users");
+            router.push("/catalogue");
         } catch (err) {
             setError(errorMessage(err));
             setBusy(false);

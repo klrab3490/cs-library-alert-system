@@ -19,7 +19,7 @@ const BorrowedPage = () => {
             ) : list.length === 0 ? (
                 <Empty title="You haven't borrowed any books">
                     Find a book with a copy on the shelf and borrow it from the catalogue.
-                    <div><Link href="/users" className="btn btn-primary">Browse the catalogue</Link></div>
+                    <div><Link href="/catalogue" className="btn btn-primary">Browse the catalogue</Link></div>
                 </Empty>
             ) : (
                 <ul className="book-list">

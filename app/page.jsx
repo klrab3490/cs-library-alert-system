@@ -25,7 +25,7 @@ const Home = () => {
 
     // Signed-in people go straight to their own area.
     useEffect(() => {
-        if (!loading && user) router.replace(profile?.usertype === "Admin" ? "/admin" : "/users");
+        if (!loading && user) router.replace(profile?.usertype === "Admin" ? "/admin" : "/catalogue");
     }, [loading, user, profile, router]);
 
     return (
@@ -39,7 +39,7 @@ const Home = () => {
                     </p>
                     <div className="hero-actions">
                         <Link href="/register" className="btn btn-primary btn-lg">Create account</Link>
-                        <Link href="/login" className="btn btn-secondary btn-lg">Log in</Link>
+                        <Link href="/browse" className="btn btn-secondary btn-lg">Browse the collection</Link>
                     </div>
                 </div>
 

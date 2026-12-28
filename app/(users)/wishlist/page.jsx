@@ -19,7 +19,7 @@ const WishlistPage = () => {
             ) : list.length === 0 ? (
                 <Empty title="Your wishlist is empty">
                     Save books from the catalogue to keep track of them.
-                    <div><Link href="/users" className="btn btn-primary">Browse the catalogue</Link></div>
+                    <div><Link href="/catalogue" className="btn btn-primary">Browse the catalogue</Link></div>
                 </Empty>
             ) : (
                 <ul className="book-list">

@@ -31,7 +31,7 @@ const LoginPage = () => {
             });
             role = "User";
         }
-        router.push(role === "Admin" ? "/admin" : "/users");
+        router.push(role === "Admin" ? "/admin" : "/catalogue");
     };
 
     const run = async (signIn) => {
