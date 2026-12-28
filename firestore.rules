@@ -35,7 +35,7 @@ service cloud.firestore {
       allow delete: if isAdmin();
     }
 
-    // Catalogue: { book, author, total, available, price, borrowedby[] }
+    // Catalogue: { book, author, subject, category, edition, total, available, price, borrowedby[] }
     match /Books/{bookId} {
       allow read: if signedIn();
       allow create, delete: if isAdmin();
