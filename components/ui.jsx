@@ -1,5 +1,8 @@
 "use client";
 
+import { Card } from "@/components/shadcn/card";
+import BookCover from "@components/BookCover";
+
 import { createContext, useCallback, useContext, useRef, useState } from "react";
 import { MdBookmark, MdBookmarkBorder } from "react-icons/md";
 import { areaColor, displayTitle, ordinal, subjectOf } from "@lib/catalogue";
@@ -83,19 +86,40 @@ export function BookMeta({ book }) {
     );
 }
 
-export function BookRow({ book, note, children }) {
+const rupees = (n) => `₹${Number(n).toLocaleString("en-IN")}`;
+
+// A book as a card: subject band, title, price, copies on the shelf, then the actions.
+export function BookRow({ book, note, children, showStock = true }) {
+    const subject = subjectOf(book);
     return (
-        <li className="book-row">
-            <Spine book={book} />
-            <div className="book-row-main">
-                <h3 className="book-title">{displayTitle(book.book)}</h3>
-                <BookMeta book={book} />
-            </div>
-            <div className="book-row-stock">
-                <Copies available={book.available} total={book.total} />
-                {note && <span className="book-note">{note}</span>}
-            </div>
-            {children && <div className="book-row-actions">{children}</div>}
+        <li className="book-card-item">
+            <Card className="book-card h-full gap-0 overflow-hidden py-0" style={{ "--spine": areaColor(book) }}>
+                <div className="book-card-cover">
+                    <BookCover book={book} />
+                    <span className="book-card-band">
+                        <span className="book-card-code" title={subject.name}>{subject.code}</span>
+                    </span>
+                </div>
+                <div className="book-card-body">
+                    <h3 className="book-title" title={displayTitle(book.book)}>{displayTitle(book.book)}</h3>
+                    <p className="book-card-author">{book.author || "Unknown author"}</p>
+                    <p className="book-card-facts">
+                        <span>{subject.name}</span>
+                        {book.category && book.category !== "Textbook" && <span>{book.category}</span>}
+                        {book.edition ? <span>{ordinal(book.edition)} edition</span> : null}
+                    </p>
+                </div>
+                <div className="book-card-stock">
+                    <span className="book-card-price">{book.price ? rupees(book.price) : <span className="book-card-noprice">Price not listed</span>}</span>
+                    {showStock ? (
+                        <Copies available={book.available} total={book.total} />
+                    ) : (
+                        <span className="book-card-held">{Number(book.total) || 1} {Number(book.total) === 1 ? "copy" : "copies"} in the library</span>
+                    )}
+                    {note && <span className="book-note">{note}</span>}
+                </div>
+                {children && <div className="book-card-actions">{children}</div>}
+            </Card>
         </li>
     );
 }
