@@ -1,3 +1,4 @@
+import Footer from "@components/Footer";
 import Nav from "@components/Nav";
 import { ToastProvider } from "@components/ui";
 import { ThemeProvider } from "@components/ThemeProvider";
@@ -38,6 +39,7 @@ const RootLayout = ({ children }) => (
                 <ToastProvider>
                     <Nav />
                     <main>{children}</main>
+                    <Footer />
                 </ToastProvider>
             </ThemeProvider>
         </body>
