@@ -1,72 +1,69 @@
-'use client';
+"use client";
 
-import { auth, db } from '@lib/firebase.config';
-import { createUserWithEmailAndPassword } from 'firebase/auth';
-import { doc, serverTimestamp, setDoc } from 'firebase/firestore';
-import { useRouter } from 'next/navigation';
-import { useState } from 'react';
-import { ImUserPlus } from "react-icons/im";
+import Link from "next/link";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { createUserWithEmailAndPassword } from "firebase/auth";
+import { doc, serverTimestamp, setDoc } from "firebase/firestore";
+import { auth, db } from "@lib/firebase.config";
+import { errorMessage } from "@lib/library";
+import { Field } from "@components/ui";
 
-const page = () => {
-  const [data,setData] = useState({});
-  const router = useRouter();
+const RegisterPage = () => {
+    const router = useRouter();
+    const [form, setForm] = useState({ name: "", email: "", password: "" });
+    const [error, setError] = useState("");
+    const [busy, setBusy] = useState(false);
 
-  const userInputs = [
-    {id:"name", label:"Name : ", type:"text", placeholder:"Enter Full Name"}, 
-    {id:"email", label:"Email ID : ", type:"email", placeholder:"Enter Email ID"}, 
-    {id:"password", label:"Password : ", type:"password", placeholder:"Enter Password"}, 
-  ];
+    const set = (key) => (e) => setForm({ ...form, [key]: e.target.value });
 
-  const handleInputs = (e) => {
-    e.preventDefault();
-    const id = e.target.id;
-    const value = e.target.value;
-    setData({...data, [id]:value})
-  };
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        setError("");
+        setBusy(true);
+        try {
+            const { user } = await createUserWithEmailAndPassword(auth, form.email.trim(), form.password);
+            await setDoc(doc(db, "Users", user.uid), {
+                name: form.name.trim(),
+                email: form.email.trim(),
+                usertype: "User",
+                timeStamp: serverTimestamp(),
+            });
+            router.push("/users");
+        } catch (err) {
+            setError(errorMessage(err));
+            setBusy(false);
+        }
+    };
 
-  // console.log(data);
+    return (
+        <div className="shell auth">
+            <div className="auth-card">
+                <h1 className="auth-title">Create an account</h1>
+                <p className="auth-sub">You can borrow books and keep a wishlist once you’re signed up.</p>
 
-  const handleAdd = async(e) => {
-    e.preventDefault();
-    try {
-      const result = await createUserWithEmailAndPassword(auth,data.email,data.password);
-      await setDoc(doc(db,"Users",result.user.uid),{
-        ...data,
-        usertype: "User",
-        timeStamp: serverTimestamp()
-      });
-      router.push("/");
-    } catch (error) { 
-      console.log(error);
-    }
-  }
+                <form className="panel form-grid" onSubmit={handleSubmit}>
+                    <Field label="Full name" id="name">
+                        <input id="name" className="input" autoComplete="name" required value={form.name} onChange={set("name")} />
+                    </Field>
+                    <Field label="Email" id="email">
+                        <input id="email" className="input" type="email" autoComplete="email" required value={form.email} onChange={set("email")} />
+                    </Field>
+                    <Field label="Password" id="password" hint="At least 6 characters.">
+                        <input id="password" className="input" type="password" autoComplete="new-password" minLength={6} required value={form.password} onChange={set("password")} />
+                    </Field>
+                    {error && <p className="form-error" role="alert">{error}</p>}
+                    <button type="submit" className="btn btn-primary btn-lg btn-block" disabled={busy}>
+                        {busy ? "Creating account…" : "Create account"}
+                    </button>
+                </form>
 
-  return (
-    <div className="new">
-      <div className="newContainer">
-        <div className="bottom">
-          <div className="left flex-center">
-            <ImUserPlus size={100} className='' />
-          </div>
-          <div className="right">
-            <form onSubmit={handleAdd}>
-              <div className="form">
-                {userInputs.map((input) => (
-                  <div className="formInput" key={input.id}>
-                    <label className='label'>{input.label}</label>
-                    <input className='input' id={input.id} type={input.type} placeholder={input.placeholder} onChange={handleInputs} />
-                </div>
-                ))}
-              </div>
-              <div className="p-2 flex-center">
-                <button type='submit' className='mt-2 font-bold p-4 bg-teal-500 text-white' > Send </button>
-              </div>
-            </form>
-          </div>
+                <p className="auth-foot">
+                    Already have an account? <Link href="/login">Log in</Link>
+                </p>
+            </div>
         </div>
-      </div>
-    </div>
-  );
+    );
 };
 
-export default page;
+export default RegisterPage;

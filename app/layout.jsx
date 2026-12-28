@@ -1,28 +1,21 @@
-import Nav from '@components/Nav';
-import Provider from '@components/Provider';
-import '@styles/global.css';
+import Nav from "@components/Nav";
+import { ToastProvider } from "@components/ui";
+import "@styles/global.css";
 
 export const metadata = {
-    title: "Library Alert System",
-    description: "Discover & Share AI Prompts"
-}
+    title: "CS Library",
+    description: "Search the Computer Science department library, borrow books and keep a wishlist.",
+};
 
-const Rootlayout = ({children}) => {
-    return (
-        <html lang="en">
-            <body>
-                <Provider>
-                    <div className="main">
-                        <div className="gradient" />
-                    </div>
-                    <main className="app">
-                        <Nav />
-                        {children}
-                    </main>
-                </Provider>
-            </body>
-        </html>
-    )
-}
+const RootLayout = ({ children }) => (
+    <html lang="en">
+        <body>
+            <ToastProvider>
+                <Nav />
+                <main>{children}</main>
+            </ToastProvider>
+        </body>
+    </html>
+);
 
-export default Rootlayout;
+export default RootLayout;
