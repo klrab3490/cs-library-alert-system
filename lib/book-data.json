@@ -1,2017 +1,2214 @@
 [
- {
-  "book": "8051 Microcontroller and Embedded Systems Using Assembly and C.",
-  "author": "Mazidi, Muhammad Ali",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 635
- },
- {
-  "book": "8051 Microcontroller: Architecture, Programing and Applications.",
-  "author": "Ayala, Kenneth J",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 295
- },
- {
-  "book": "8051 Microcontrollers: An Applications Based Introduction.",
-  "author": "Calcutt, David",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 295
- },
- {
-  "book": "8088 and 8086 Microprocessors: Programming, Interfacing, Software, Hardware and Application 4th Ed.",
-  "author": "Triebel, Walter A",
-  "subject": "MCU",
-  "category": "Textbook",
-  "edition": 4,
-  "total": 2,
-  "available": 2,
-  "price": 350
- },
- {
-  "book": "Access 2000 for Dummies.",
-  "author": "Kaufeld, John",
-  "subject": "GEN",
-  "category": "Self-study guide",
-  "total": 1,
-  "available": 1,
-  "price": 199
- },
- {
-  "book": "Advanced Compiler Design Implementation.",
-  "author": "Muchnick, Steven S",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 550
- },
- {
-  "book": "Advanced Computer Architecture.",
-  "author": "Parthasarathy, K A",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 238
- },
- {
-  "book": "Advanced Concepts in Operating Systems: Distributed Database and Multiprocessor Operating Systems",
-  "author": "Singhal, Mukesh",
-  "subject": "OS",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 495
- },
- {
-  "book": "Advanced Information Technology .",
-  "author": "Jaiswal, S",
-  "subject": "GEN",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 320
- },
- {
-  "book": "Advanced Microprocessors and Peripherals.",
-  "author": "Bhurchandi, K M",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 585
- },
- {
-  "book": "Applied Cryptography",
-  "author": "Bruice Schneier",
-  "subject": "SEC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 413
- },
- {
-  "book": "Algorithms + Data Structures=programs.",
-  "author": "Wirth, Niklaus",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 125
- },
- {
-  "book": "Book on C: Programming in C.",
-  "author": "Kelley, A L",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 275
- },
- {
-  "book": "C 4 U.",
-  "author": "Thomas, P O",
-  "subject": "PRG",
-  "category": "Self-study guide",
-  "total": 2,
-  "available": 2,
-  "price": 150
- },
- {
-  "book": "C Through Objects",
-  "author": "Connely, John",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 249
- },
- {
-  "book": "C#: An Object Oriented Approach.",
-  "author": "Xavier, C",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 320
- },
- {
-  "book": "C++ Programming Bible.",
-  "author": "Stevens, Al",
-  "subject": "PRG",
-  "category": "Reference",
-  "total": 1,
-  "available": 1,
-  "price": 299
- },
- {
-  "book": "Compilers, Principles, Techniques and Tools.",
-  "author": "Aho, Alfred V",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 425
- },
- {
-  "book": "The Complete Reference C++",
-  "author": "Schildt, Herbert",
-  "subject": "PRG",
-  "category": "Reference",
-  "total": 2,
-  "available": 2,
-  "price": 485
- },
- {
-  "book": "Complete Reference Java 2 5th Ed.",
-  "author": "Schildt, Herbert",
-  "subject": "PRG",
-  "category": "Reference",
-  "edition": 5,
-  "total": 2,
-  "available": 2,
-  "price": 585
- },
- {
-  "book": "Complete Reference VC++6.",
-  "author": "Pappas, Chris H",
-  "subject": "PRG",
-  "category": "Reference",
-  "total": 2,
-  "available": 2,
-  "price": 395
- },
- {
-  "book": "Comprehensive Approach to Microcontrollers: 8051 and MSP 430 Microcontroller Family Architecture …",
-  "author": "Godse, A P",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 395
- },
- {
-  "book": "Computer Algorithms: Introduction to Design and Analysis 3rd Ed.",
-  "author": "Baase, Sara",
-  "subject": "ALG",
-  "category": "Textbook",
-  "edition": 3,
-  "total": 1,
-  "available": 1,
-  "price": 325
- },
- {
-  "book": "Computer Architecture and Parallel Processing.",
-  "author": "Hwang, Kai",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 163
- },
- {
-  "book": "Computer Architecture: A Quantitative Approach.",
-  "author": "Hennessy, John L",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 395
- },
- {
-  "book": "Computer Graphics C Version.",
-  "author": "Hearn, Donald D",
-  "subject": "GFX",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 825
- },
- {
-  "book": "Computer Graphics: Principles and Practice.",
-  "author": "Foley, James D",
-  "subject": "GFX",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 599
- },
- {
-  "book": "Computer Networking: A Top Down Approach Featuring the Internet 3rd Ed.",
-  "author": "Kurose, James F",
-  "subject": "NET",
-  "category": "Textbook",
-  "edition": 3,
-  "total": 2,
-  "available": 2,
-  "price": 575
- },
- {
-  "book": "Computer Networks.",
-  "author": "Tanenbaum, Andrew S",
-  "subject": "NET",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 225
- },
- {
-  "book": "Computer Networks: A Systems Approach .",
-  "author": "Peterson, Larry L",
-  "subject": "NET",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 487.5
- },
- {
-  "book": "Computer Organisation and Design.",
-  "author": "Chaudhuri, Pal P",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 350
- },
- {
-  "book": "Computer Organization .",
-  "author": "Hamacher, V Carl",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 362
- },
- {
-  "book": "Computer Organization and Architecture: Designing Performance.",
-  "author": "Stallings, William",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 250
- },
- {
-  "book": "Computer Programming in C",
-  "author": "Rajaraman, V",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 150
- },
- {
-  "book": "Computer System Architecturte.",
-  "author": "Mano, Morris M",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 195
- },
- {
-  "book": "Computer Systems Organization and Architecture.",
-  "author": "Carpinelli, John D",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 295
- },
- {
-  "book": "Concepts of Programming Languages 4th Ed.",
-  "author": "Sebesta, Robert W",
-  "subject": "PLC",
-  "category": "Textbook",
-  "edition": 4,
-  "total": 1,
-  "available": 1,
-  "price": 325
- },
- {
-  "book": "Creating a Winning e Business.",
-  "author": "Napier, A Albert",
-  "subject": "WEB",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 395
- },
- {
-  "book": "Cryptography and Network Security: Principles and Practices.",
-  "author": "Stallings, William",
-  "subject": "SEC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 225
- },
- {
-  "book": "Data and Computer Communications 8the Ed.",
-  "author": "Stallings, William",
-  "subject": "NET",
-  "category": "Textbook",
-  "edition": 8,
-  "total": 2,
-  "available": 2,
-  "price": 699
- },
- {
-  "book": "Data Communications and Networking 2nd Ed.",
-  "author": "Forouzan, Behrouz A",
-  "subject": "NET",
-  "category": "Textbook",
-  "edition": 2,
-  "total": 2,
-  "available": 2,
-  "price": 387
- },
- {
-  "book": "Data Communications Computer Networks and Open Systems.",
-  "author": "Halsall, Fred",
-  "subject": "NET",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 375
- },
- {
-  "book": "Data Networks 2nd Ed.",
-  "author": "Bertsekas, Dimitri",
-  "subject": "NET",
-  "category": "Textbook",
-  "edition": 2,
-  "total": 2,
-  "available": 2,
-  "price": 340
- },
- {
-  "book": "Data Structures and Algorithms.",
-  "author": "Aho, Alfred V",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 535
- },
- {
-  "book": "Database System Concepts 6th Ed.",
-  "author": "Silberschatz, Abraham",
-  "subject": "DB",
-  "category": "Textbook",
-  "edition": 6,
-  "total": 1,
-  "available": 1,
-  "price": 852.8
- },
- {
-  "book": "Design of the Unix Operating System.",
-  "author": "Bach, Maurice J",
-  "subject": "OS",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 195
- },
- {
-  "book": "Digital Computer Electronics.",
-  "author": "Malvino, Aibert Paul",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 265
- },
- {
-  "book": "Embedded System Design: A Unified Hardware/ Software Introduction.",
-  "author": "Vahid, Frank",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 389
- },
- {
-  "book": "Embedded Systems Design",
-  "author": "Bailey, Oliver",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 299
- },
- {
-  "book": "Embedded Systems: Architecture, Programming and Design.",
-  "author": "Kamal, Raj",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 275
- },
- {
-  "book": "Embedded/real-Time Systems: Concepts, Design and Programming.",
-  "author": "Prasad, K V K K",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 549
- },
- {
-  "book": "Exploring Word 2002.",
-  "author": "Bahl, Ragahav",
-  "subject": "GEN",
-  "category": "Self-study guide",
-  "total": 1,
-  "available": 1,
-  "price": 115
- },
- {
-  "book": "First Course in Computers.",
-  "author": "Saxena, Sanjay",
-  "subject": "GEN",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 200
- },
- {
-  "book": "Fundamentals of Computers.",
-  "author": "Rajaraman, V",
-  "subject": "GEN",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 125
- },
- {
-  "book": "Fundamentals of Database Systems .",
-  "author": "Elmasri, Ramez",
-  "subject": "DB",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 175
- },
- {
-  "book": "Fundamentals of Object, Oriented Design in UML",
-  "author": "Page-Jones, Meilir",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 295
- },
- {
-  "book": "Fundamentals of Software Engineering.",
-  "author": "Mall, Rajib",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 125
- },
- {
-  "book": "Fundamentals of Software Engineering.",
-  "author": "Ghezzi, Carlo",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 195
- },
- {
-  "book": "How to Do Everything With the Internet.",
-  "author": "Jones, Dennis",
-  "subject": "WEB",
-  "category": "Self-study guide",
-  "total": 1,
-  "available": 1,
-  "price": 325
- },
- {
-  "book": "How to Pass Data Interpretation Tests.",
-  "author": "Bryon, Mike",
-  "subject": "GEN",
-  "category": "Problems & practice",
-  "total": 1,
-  "available": 1,
-  "price": 175
- },
- {
-  "book": "Information Theory and Coding.",
-  "author": "Chitode, J S",
-  "subject": "TOC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 250
- },
- {
-  "book": "Integrated Approach to Software Engineering 2nd Ed.",
-  "author": "Jalote, Pankaj",
-  "subject": "SE",
-  "category": "Textbook",
-  "edition": 2,
-  "total": 1,
-  "available": 1,
-  "price": 275
- },
- {
-  "book": "Intel Microprocessors 8086/8088, 80186/80188, 80286, 80386, 80486, Pentium and Pentium Processor …",
-  "author": "Brey, Barry B",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 350
- },
- {
-  "book": "Internet Cryptography",
-  "author": "Smith, Richard E",
-  "subject": "SEC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 250
- },
- {
-  "book": "Internet for Dummies 7th Ed.",
-  "author": "Levine, John R",
-  "subject": "WEB",
-  "category": "Self-study guide",
-  "edition": 7,
-  "total": 1,
-  "available": 1,
-  "price": 199
- },
- {
-  "book": "Internet With Webpage/website Design Bible.",
-  "author": "Underdahl, Brian",
-  "subject": "WEB",
-  "category": "Reference",
-  "total": 1,
-  "available": 1,
-  "price": 399
- },
- {
-  "book": "Internetworking With TCP/IP Vol, 1: Principles Protocols and Architectures Ed.4",
-  "author": "Comer, Douglas E",
-  "subject": "NET",
-  "category": "Textbook",
-  "edition": 4,
-  "total": 1,
-  "available": 1,
-  "price": 350
- },
- {
-  "book": "Introduction to Algorithms .",
-  "author": "Cormen, Thomas H",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 425
- },
- {
-  "book": "Introduction to Automata Theory, Languages and Computation.",
-  "author": "Hopcroft, John E",
-  "subject": "TOC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 475
- },
- {
-  "book": "Introduction to Computers.",
-  "author": "Norton, Peter",
-  "subject": "GEN",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 350
- },
- {
-  "book": "Introduction to Formal Languages and Automata.",
-  "author": "Linz, Peter",
-  "subject": "TOC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 275
- },
- {
-  "book": "Introduction to Languages and the Theory of Computation 3rd Ed.",
-  "author": "Martin, John C",
-  "subject": "TOC",
-  "category": "Textbook",
-  "edition": 3,
-  "total": 2,
-  "available": 2,
-  "price": 225
- },
- {
-  "book": "Java Programming: A Practical Approach.",
-  "author": "Xavier, C",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 510
- },
- {
-  "book": "Linux: The Complete Reference 6th Ed.",
-  "author": "Petersen, Richard",
-  "subject": "OS",
-  "category": "Reference",
-  "edition": 6,
-  "total": 2,
-  "available": 2,
-  "price": 625
- },
- {
-  "book": "LISP 3rd Ed.",
-  "author": "Winston, P H",
-  "subject": "PLC",
-  "category": "Textbook",
-  "edition": 3,
-  "total": 2,
-  "available": 2,
-  "price": 635
- },
- {
-  "book": "Managing Software Projects",
-  "author": "Tsui, Frank",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 325
- },
- {
-  "book": "Micro Controllers and Aplications.",
-  "author": "Kalpthi, Ramani",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 415
- },
- {
-  "book": "Micro Processors and Interfacing Programming and Hardware.",
-  "author": "Hall, Douglas V",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 300
- },
- {
-  "book": "Microcomputer Systems:The 8086/8088 Family Architecture, Programming and Design.",
-  "author": "Liu, Yu Cheng",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 195
- },
- {
-  "book": "Microcontroller Idea Book Circuits, Programs and Applications.",
-  "author": "Axelson, Jan",
-  "subject": "MCU",
-  "category": "Reference",
-  "total": 1,
-  "available": 1,
-  "price": 150
- },
- {
-  "book": "Microcontrollers: Architecture, Programming, Interfacing and System Design.",
-  "author": "Kamal, Raj",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 499
- },
- {
-  "book": "Microcontrollers: Theory and Applications.",
-  "author": "Deshmukh, Ajay V",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 235
- },
- {
-  "book": "Microprocessor and Its Applications.",
-  "author": "Godse, A P",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 375
- },
- {
-  "book": "Microprocessor, Architecture, Programming and Applications With the 8085.",
-  "author": "Gaonkar, Ramesh",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 360
- },
- {
-  "book": "Microprocessors, Interfacing and Applications.",
-  "author": "Singh, Renu",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 200
- },
- {
-  "book": "Modern Information Retrieval.",
-  "author": "Yates, Baeza-Ricardo",
-  "subject": "DB",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 410
- },
- {
-  "book": "Modern Operating Systems.",
-  "author": "Tanenbaum, Andrew S",
-  "subject": "OS",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 450
- },
- {
-  "book": "Multimedia: Computing, Communications and Applications.",
-  "author": "Steinmetz, Ralf",
-  "subject": "GFX",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 395
- },
- {
-  "book": "Object Oriented Analysis and Design With Applications 2nd Ed.",
-  "author": "Booch, Grady",
-  "subject": "SE",
-  "category": "Textbook",
-  "edition": 2,
-  "total": 1,
-  "available": 1,
-  "price": 450
- },
- {
-  "book": "Object Oriented Programming in C++ 3rd Ed.",
-  "author": "Lafore, Robert",
-  "subject": "PRG",
-  "category": "Textbook",
-  "edition": 3,
-  "total": 2,
-  "available": 2,
-  "price": 450
- },
- {
-  "book": "Object Oriented Programming With C++.",
-  "author": "Balagurusamy, E",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 165
- },
- {
-  "book": "Office XP Bible",
-  "author": "Willett, Edward C",
-  "subject": "GEN",
-  "category": "Reference",
-  "total": 2,
-  "available": 2,
-  "price": 399
- },
- {
-  "book": "Operating System Concepts.",
-  "author": "Silberschatz, Abraham",
-  "subject": "OS",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 492
- },
- {
-  "book": "Operating System Principles 7th Ed.",
-  "author": "Silberschatz, Abraham",
-  "subject": "OS",
-  "category": "Textbook",
-  "edition": 7,
-  "total": 1,
-  "available": 1,
-  "price": 413
- },
- {
-  "book": "Operating Systems .",
-  "author": "Nutt, Gary",
-  "subject": "OS",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 699
- },
- {
-  "book": "Oracle 8i",
-  "author": "Couchman,Jason S",
-  "subject": "DB",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 475
- },
- {
-  "book": "PC Upgrade and Repair Black Book.",
-  "author": "Gilster, Ron",
-  "subject": "GEN",
-  "category": "Reference",
-  "total": 2,
-  "available": 2,
-  "price": 399
- },
- {
-  "book": "Principles of Database Systems.",
-  "author": "Ullman, Jeffrey O",
-  "subject": "DB",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 320
- },
- {
-  "book": "Problem Solving Using C",
-  "author": "Rajaram, R",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 80
- },
- {
-  "book": "Programming in Ansi C.",
-  "author": "Balagurusamy, E",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 190
- },
- {
-  "book": "Programming Languages: Concepts and Constructs .",
-  "author": "Sethi, Ravi",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 365
- },
- {
-  "book": "Programming Languages: Paradigm and Practice.",
-  "author": "Appleby, Doris",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 195
- },
- {
-  "book": "Programming the World Wide Web",
-  "author": "Sebesta, Robert W",
-  "subject": "WEB",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 560
- },
- {
-  "book": "Programming With C.",
-  "author": "Venugopal, K R",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 180
- },
- {
-  "book": "Programming With C++",
-  "author": "Ravichandran, D",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 199
- },
- {
-  "book": "Programming With C.",
-  "author": "Gottfried, Byron",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 245
- },
- {
-  "book": "Programming With Java: A Primer 4th Ed.",
-  "author": "Balagurusamy, E",
-  "subject": "PRG",
-  "category": "Textbook",
-  "edition": 4,
-  "total": 2,
-  "available": 2,
-  "price": 680
- },
- {
-  "book": "Projects Using C: With Concepts and Algorithms",
-  "author": "Varalakshmi, P V N",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 460
- },
- {
-  "book": "PROLOG: Programming for Artificial Intelligence.",
-  "author": "Bratko, Ivan",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 799
- },
- {
-  "book": "Randomized Algorithms.",
-  "author": "Motwani, Rajeev",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 395
- },
- {
-  "book": "Real Time Systems Design and Analysis",
-  "author": "Laplante, Phillip A",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 275
- },
- {
-  "book": "Sams Teach Yourself C in 21 Days.",
-  "author": "Aitken, Peter",
-  "subject": "PRG",
-  "category": "Self-study guide",
-  "total": 1,
-  "available": 1,
-  "price": 225
- },
- {
-  "book": "Software Architecture: Perspectives on an Emerging Discipline.",
-  "author": "Shaw, Mary",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 195
- },
- {
-  "book": "Software Engineering.",
-  "author": "Sommerville, Ian",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 375
- },
- {
-  "book": "Software Project Management 2nd Ed.",
-  "author": "Hughes, Bob",
-  "subject": "SE",
-  "category": "Textbook",
-  "edition": 2,
-  "total": 1,
-  "available": 1,
-  "price": 285
- },
- {
-  "book": "Software Project Management: A Concise Study.",
-  "author": "Kelkar, S A",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 125
- },
- {
-  "book": "Systems Programming and Operating Systems 2nd Ed.",
-  "author": "Dhamdhere, D M",
-  "subject": "PLC",
-  "category": "Textbook",
-  "edition": 2,
-  "total": 1,
-  "available": 1,
-  "price": 240
- },
- {
-  "book": "TCP/IP Protocol Suite.",
-  "author": "Forouzan, Behrouz A",
-  "subject": "NET",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 585
- },
- {
-  "book": "Test Your C Skills.",
-  "author": "Kanetkar, Yashavant P",
-  "subject": "PRG",
-  "category": "Problems & practice",
-  "total": 1,
-  "available": 1,
-  "price": 210
- },
- {
-  "book": "Testing Computer Software 2nd Ed.",
-  "author": "Kaner, Cem",
-  "subject": "SE",
-  "category": "Textbook",
-  "edition": 2,
-  "total": 1,
-  "available": 1,
-  "price": 295
- },
- {
-  "book": "Theory & Problems of Programming With C++ 2nd Ed.",
-  "author": "Hubbard, John R",
-  "subject": "PRG",
-  "category": "Problems & practice",
-  "edition": 2,
-  "total": 2,
-  "available": 2,
-  "price": 175
- },
- {
-  "book": "Unified Software Development Process.",
-  "author": "Jacobson, Ivar",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 125
- },
- {
-  "book": "Upgrading and Repairing PCS.",
-  "author": "Mueller, Scott",
-  "subject": "GEN",
-  "category": "Reference",
-  "total": 1,
-  "available": 1,
-  "price": 650
- },
- {
-  "book": "Upgrading Your PC in Easy Steps",
-  "author": "Austin, Brian",
-  "subject": "GEN",
-  "category": "Self-study guide",
-  "total": 2,
-  "available": 2,
-  "price": 79
- },
- {
-  "book": "Visual Basic 6 Database Programming Bible.",
-  "author": "Freeze, Wayne",
-  "subject": "PRG",
-  "category": "Reference",
-  "total": 1,
-  "available": 1,
-  "price": 399
- },
- {
-  "book": "Visual Basic 6: The Complete Reference.",
-  "author": "Jerke, Noel",
-  "subject": "PRG",
-  "category": "Reference",
-  "total": 1,
-  "available": 1,
-  "price": 395
- },
- {
-  "book": "Visual Basic. NET Programming.",
-  "author": "Holzner, Steven",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 450
- },
- {
-  "book": "Visual C++6 Programming Bible.",
-  "author": "Leinecker, Richard C",
-  "subject": "PRG",
-  "category": "Reference",
-  "total": 1,
-  "available": 1,
-  "price": 499
- },
- {
-  "book": "Web Commerce Technology Handbook",
-  "author": "Minoli, Daniel",
-  "subject": "WEB",
-  "category": "Reference",
-  "total": 2,
-  "available": 2,
-  "price": 295
- },
- {
-  "book": "XML: The Complete Reference.",
-  "author": "Williamson, Heather",
-  "subject": "WEB",
-  "category": "Reference",
-  "total": 1,
-  "available": 1,
-  "price": 795
- },
- {
-  "book": "Big Data Analytics",
-  "author": "Ohlhorst, J Frank.",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 695
- },
- {
-  "book": "Bioinformatics Methods and Applications",
-  "author": "Rastogi, S C.",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 475
- },
- {
-  "book": "Classic Data Structures",
-  "author": "Samanta, Debasis",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 495
- },
- {
-  "book": "Computer Graphics",
-  "author": "Donald Hearn",
-  "subject": "GFX",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 875
- },
- {
-  "book": "Cryptography and Network Security.",
-  "author": "Forouzan, Behrouz A.",
-  "subject": "SEC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 695
- },
- {
-  "book": "Data Mining: Concepts and Techniques..",
-  "author": "Han, Jiawei.",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 565
- },
- {
-  "book": "Design Analysis of Algorithms",
-  "author": "Sridhar",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 625
- },
- {
-  "book": "Digital Image Processing",
-  "author": "Rafael.C Gonzalez",
-  "subject": "GFX",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 875
- },
- {
-  "book": "Distributed Systems, Concepts and Design 3rd Ed.",
-  "author": "George Coulouris",
-  "subject": "OS",
-  "category": "Textbook",
-  "edition": 3,
-  "total": 1,
-  "available": 1,
-  "price": 395
- },
- {
-  "book": "Engineering Design A Project Based Introduction",
-  "author": "Dym, Clive",
-  "subject": "GEN",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 529
- },
- {
-  "book": "Exploring Engineering",
-  "author": "Kosky, Philip.",
-  "subject": "GEN",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 649
- },
- {
-  "book": "Fundamental Concepts of Bioinformatics",
-  "author": "Dan E Krane",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 575
- },
- {
-  "book": "Object Oriented Systems Development: Using the Unified Modeling Language",
-  "author": "Bahrami, Ali.",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 625
- },
- {
-  "book": "Pattern Recognition and Image Analysis.",
-  "author": "Earl Gose",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 619
- },
- {
-  "book": "Principles of Management",
-  "author": "P C Tripathi",
-  "subject": "GEN",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 499
- },
- {
-  "book": "Principles of Soft Computing 2nd edition",
-  "author": "S N Sivanandam",
-  "subject": "AI",
-  "category": "Textbook",
-  "edition": 2,
-  "total": 1,
-  "available": 1,
-  "price": 699
- },
- {
-  "book": "Programming With Java: A Primer",
-  "author": "Balagurusamy, E.",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 450
- },
- {
-  "book": "Data Structures Using C",
-  "author": "Reema Thareja",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 560
- },
- {
-  "book": "Programming Language Pragmatics",
-  "author": "Scott, Michael L.",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 625
- },
- {
-  "book": "System Software",
-  "author": "Beck, Leland L.",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 599
- },
- {
-  "book": "Computer Fundamentals and Programming in C",
-  "author": "Reema Thareja",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 525
- },
- {
-  "book": "Advanced Computer Architecture: Parallelism Scalability Programmability",
-  "author": "Hwang, Kai",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 840
- },
- {
-  "book": "Introduction to the Design and Analysis of Algorithms",
-  "author": "Levitin, Anany",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 650
- },
- {
-  "book": "Elements of Discrete Mathematics: A Computer Oriented Approach",
-  "author": "Liu, C L",
-  "subject": "TOC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 550
- },
- {
-  "book": "Microprocessors and Microcontrollers",
-  "author": "Kani, A Nagoor",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 545
- },
- {
-  "book": "Computer Networks",
-  "author": "Tanenbaum, Andrew S",
-  "subject": "NET",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 250
- },
- {
-  "book": "Artificial Intelligence",
-  "author": "Nilsson Nils J",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 395
- },
- {
-  "book": "Artificial Intelligence",
-  "author": "Luger, George F",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 799
- },
- {
-  "book": "Artificial Intelligence",
-  "author": "Russell, Stuart",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 879
- },
- {
-  "book": "Big Data And Analytics",
-  "author": "Acharya, Seema",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 589
- },
- {
-  "book": "Big Data",
-  "author": "Schmarzo, Bill",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 599
- },
- {
-  "book": "Big Data",
-  "author": "Dt Editorial",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 899
- },
- {
-  "book": "Compilers",
-  "author": "Aho, Alfred V",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 425
- },
- {
-  "book": "Computer Algorithms",
-  "author": "Baase, Sara",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 699
- },
- {
-  "book": "Cryptography And Network Security",
-  "author": "Stallings William",
-  "subject": "SEC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 225
- },
- {
-  "book": "Data Algorithms",
-  "author": "Parsian, Mahmoud",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 1550
- },
- {
-  "book": "Data Communications And Networking",
-  "author": "Forouzan, Behrouz A",
-  "subject": "NET",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 425
- },
- {
-  "book": "Data Mining- Concepts, Models, Methods, And Algorithms",
-  "author": "Kantardzic, Mehmed",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 629
- },
- {
-  "book": "Database System Concepts",
-  "author": "Silberschatz, Abraham",
-  "subject": "DB",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 860
- },
- {
-  "book": "Database Systems Concepts, Designs And Application 2nd Ed",
-  "author": "Singh, Shio Kumar",
-  "subject": "DB",
-  "category": "Textbook",
-  "edition": 2,
-  "total": 1,
-  "available": 1,
-  "price": 450
- },
- {
-  "book": "Deep Learning",
-  "author": "Josh Patterson",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 1475
- },
- {
-  "book": "Design And Analysis Of Algorithms",
-  "author": "Sridhar, S",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 625
- },
- {
-  "book": "Digital Image Processing",
-  "author": "Gonzalez, Rafael C",
-  "subject": "GFX",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 599
- },
- {
-  "book": "Distributed Systems",
-  "author": "Tanenbaum, Andrew S",
-  "subject": "OS",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 629
- },
- {
-  "book": "Effective Methods For Software Testing",
-  "author": "Perry, William E",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 499
- },
- {
-  "book": "Fundamentals Of Data Structures In C",
-  "author": "Horowitz Sahni",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 395
- },
- {
-  "book": "Fundamentals Of Database Systems",
-  "author": "Elmasri Ramez",
-  "subject": "DB",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 575
- },
- {
-  "book": "Fundamentals Of Python",
-  "author": "Lambert, Kenneth A",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 3,
-  "available": 3,
-  "price": 399
- },
- {
-  "book": "Fundamentals Of Software Engineering",
-  "author": "Mall, Rajib",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 325
- },
- {
-  "book": "Fuzzy Logic With Engineering Applications",
-  "author": "Ross, Timothy j",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 779
- },
- {
-  "book": "Information Security And Cyber Laws",
-  "author": "Mishra Amit Kumar",
-  "subject": "SEC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 395
- },
- {
-  "book": "Information Security And Cyber Laws",
-  "author": "Sharma Pankaj",
-  "subject": "SEC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 265
- },
- {
-  "book": "Information Storage And Reterival",
-  "author": "Korfhage, Robert R",
-  "subject": "DB",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 559
- },
- {
-  "book": "Information Theory And Coding",
-  "author": "Goyal Varun",
-  "subject": "TOC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 265
- },
- {
-  "book": "Introduction To Algorithms",
-  "author": "Cormen Thomas H",
-  "subject": "ALG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 425
- },
- {
-  "book": "Introduction To Computation And Programming Using Python",
-  "author": "Guttag John V",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 395
- },
- {
-  "book": "Introduction To Machine Learning",
-  "author": "Alpaydin Ethem",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 625
- },
- {
-  "book": "Java: The Complete Reference",
-  "author": "Schildt , Herbert",
-  "subject": "PRG",
-  "category": "Reference",
-  "total": 2,
-  "available": 2,
-  "price": 795
- },
- {
-  "book": "Mastering C",
-  "author": "Venugopal, K R",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 650
- },
- {
-  "book": "Microprocessor And Its Applications",
-  "author": "Godse, A P",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 375
- },
- {
-  "book": "Microsoft Office 2000 For Windows For Dummies",
-  "author": "Wang, Wallace",
-  "subject": "GEN",
-  "category": "Self-study guide",
-  "total": 1,
-  "available": 1,
-  "price": 199
- },
- {
-  "book": "Mobile Computing",
-  "author": "Talukder, Asoke K",
-  "subject": "OS",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 675
- },
- {
-  "book": "Object Oriented Programming With C++",
-  "author": "Balagurusamy E",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 385
- },
- {
-  "book": "Office Xp For Dummies",
-  "author": "Wang, Wallace",
-  "subject": "GEN",
-  "category": "Self-study guide",
-  "total": 1,
-  "available": 1,
-  "price": 199
- },
- {
-  "book": "Pattern Classification",
-  "author": "Duda, Richard O",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 789
- },
- {
-  "book": "Problem Solving And Programming Concepts",
-  "author": "Sprankle, Maureen",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 699
- },
- {
-  "book": "Programing In Ansi C",
-  "author": "Balagurusamy, E",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 310
- },
- {
-  "book": "Programming Bitcoin",
-  "author": "Song, Jimmy",
-  "subject": "SEC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 1150
- },
- {
-  "book": "Programming In C",
-  "author": "Kamthane, Ashok N",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 419
- },
- {
-  "book": "Programming In C",
-  "author": "Gisha, G S",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 250
- },
- {
-  "book": "Programming In Prolog",
-  "author": "Clocksin, W F",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 2,
-  "available": 2,
-  "price": 165
- },
- {
-  "book": "Programming Language Concepts",
-  "author": "Ghezzi, Carlo",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 559
- },
- {
-  "book": "Programming With C",
-  "author": "Gottfried S Byron",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 615
- },
- {
-  "book": "Programming With C++",
-  "author": "Hubbard John R",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 725
- },
- {
-  "book": "Python",
-  "author": "Gift, Noah",
-  "subject": "PRG",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 850
- },
- {
-  "book": "Research Methodology",
-  "author": "Kothari, C R",
-  "subject": "GEN",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 399
- },
- {
-  "book": "Software Architecture",
-  "author": "Taylor, Richard N",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 639
- },
- {
-  "book": "Software Engineering",
-  "author": "Aggarwal, K K",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 399
- },
- {
-  "book": "Software Engineering:",
-  "author": "Pressman, Roger S",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 899
- },
- {
-  "book": "Software Testing",
-  "author": "Chauhan, Naresh",
-  "subject": "SE",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 610
- },
- {
-  "book": "System Software",
-  "author": "Beck, Leland L",
-  "subject": "PLC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 599
- },
- {
-  "book": "Theory Of Automata And Computation",
-  "author": "Pandey Adesh Kumar",
-  "subject": "TOC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 295
- },
- {
-  "book": "Cloud Computing",
-  "author": "Singh Shailendra Singh",
-  "subject": "OS",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 525
- },
- {
-  "book": "Cloud Computing",
-  "author": "Bhowmik Sandeep",
-  "subject": "OS",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 495
- },
- {
-  "book": "Microprocessors & Microcontrollers",
-  "author": "Mandal Soumitra Kumar",
-  "subject": "MCU",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 690
- },
- {
-  "book": "Operating systems",
-  "author": "Stallings William",
-  "subject": "OS",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 869
- },
- {
-  "book": "Digital Design",
-  "author": "Morris Mano M",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 699
- },
- {
-  "book": "Computer Fundamentals",
-  "author": "Anita Goel",
-  "subject": "GEN",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 475
- },
- {
-  "book": "Computer Organization",
-  "author": "Carl Hamacher",
-  "subject": "ARC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 595
- },
- {
-  "book": "Machine Learning",
-  "author": "Prerna Sharma Mann",
-  "subject": "AI",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 140
- },
- {
-  "book": "Cryptography And Network Security",
-  "author": "Atul Kahate",
-  "subject": "SEC",
-  "category": "Textbook",
-  "total": 1,
-  "available": 1,
-  "price": 585
- }
+  {
+    "book": "8051 Microcontroller and Embedded Systems Using Assembly and C.",
+    "author": "Mazidi, Muhammad Ali",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 635
+  },
+  {
+    "book": "8051 Microcontroller: Architecture, Programing and Applications.",
+    "author": "Ayala, Kenneth J",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 295,
+    "cover": 4026225
+  },
+  {
+    "book": "8051 Microcontrollers: An Applications Based Introduction.",
+    "author": "Calcutt, David",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 295,
+    "cover": 3758171
+  },
+  {
+    "book": "8088 and 8086 Microprocessors: Programming, Interfacing, Software, Hardware and Application 4th Ed.",
+    "author": "Triebel, Walter A",
+    "subject": "MCU",
+    "category": "Textbook",
+    "edition": 4,
+    "total": 2,
+    "available": 2,
+    "price": 350,
+    "cover": 4959594
+  },
+  {
+    "book": "Access 2000 for Dummies.",
+    "author": "Kaufeld, John",
+    "subject": "GEN",
+    "category": "Self-study guide",
+    "total": 1,
+    "available": 1,
+    "price": 199,
+    "cover": 520287
+  },
+  {
+    "book": "Advanced Compiler Design Implementation.",
+    "author": "Muchnick, Steven S",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 550,
+    "cover": 784091
+  },
+  {
+    "book": "Advanced Computer Architecture.",
+    "author": "Parthasarathy, K A",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 238,
+    "cover": 54305
+  },
+  {
+    "book": "Advanced Concepts in Operating Systems: Distributed Database and Multiprocessor Operating Systems",
+    "author": "Singhal, Mukesh",
+    "subject": "OS",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 495,
+    "cover": 5349242
+  },
+  {
+    "book": "Advanced Information Technology .",
+    "author": "Jaiswal, S",
+    "subject": "GEN",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 320,
+    "cover": 14325593
+  },
+  {
+    "book": "Advanced Microprocessors and Peripherals.",
+    "author": "Bhurchandi, K M",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 585
+  },
+  {
+    "book": "Applied Cryptography",
+    "author": "Bruice Schneier",
+    "subject": "SEC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 413,
+    "cover": 3930979
+  },
+  {
+    "book": "Algorithms + Data Structures=programs.",
+    "author": "Wirth, Niklaus",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 125,
+    "cover": 4482007
+  },
+  {
+    "book": "Book on C: Programming in C.",
+    "author": "Kelley, A L",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 275,
+    "cover": 14618775
+  },
+  {
+    "book": "C 4 U.",
+    "author": "Thomas, P O",
+    "subject": "PRG",
+    "category": "Self-study guide",
+    "total": 2,
+    "available": 2,
+    "price": 150,
+    "cover": 7382130
+  },
+  {
+    "book": "C Through Objects",
+    "author": "Connely, John",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 249,
+    "cover": 928244
+  },
+  {
+    "book": "C#: An Object Oriented Approach.",
+    "author": "Xavier, C",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 320,
+    "cover": 1325755
+  },
+  {
+    "book": "C++ Programming Bible.",
+    "author": "Stevens, Al",
+    "subject": "PRG",
+    "category": "Reference",
+    "total": 1,
+    "available": 1,
+    "price": 299
+  },
+  {
+    "book": "Compilers, Principles, Techniques and Tools.",
+    "author": "Aho, Alfred V",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 425
+  },
+  {
+    "book": "The Complete Reference C++",
+    "author": "Schildt, Herbert",
+    "subject": "PRG",
+    "category": "Reference",
+    "total": 2,
+    "available": 2,
+    "price": 485,
+    "cover": 66741
+  },
+  {
+    "book": "Complete Reference Java 2 5th Ed.",
+    "author": "Schildt, Herbert",
+    "subject": "PRG",
+    "category": "Reference",
+    "edition": 5,
+    "total": 2,
+    "available": 2,
+    "price": 585,
+    "cover": 5267107
+  },
+  {
+    "book": "Complete Reference VC++6.",
+    "author": "Pappas, Chris H",
+    "subject": "PRG",
+    "category": "Reference",
+    "total": 2,
+    "available": 2,
+    "price": 395
+  },
+  {
+    "book": "Comprehensive Approach to Microcontrollers: 8051 and MSP 430 Microcontroller Family Architecture …",
+    "author": "Godse, A P",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 395
+  },
+  {
+    "book": "Computer Algorithms: Introduction to Design and Analysis 3rd Ed.",
+    "author": "Baase, Sara",
+    "subject": "ALG",
+    "category": "Textbook",
+    "edition": 3,
+    "total": 1,
+    "available": 1,
+    "price": 325,
+    "cover": 5419543
+  },
+  {
+    "book": "Computer Architecture and Parallel Processing.",
+    "author": "Hwang, Kai",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 163,
+    "cover": 4231267
+  },
+  {
+    "book": "Computer Architecture: A Quantitative Approach.",
+    "author": "Hennessy, John L",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 395,
+    "cover": 8235535
+  },
+  {
+    "book": "Computer Graphics C Version.",
+    "author": "Hearn, Donald D",
+    "subject": "GFX",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 825,
+    "cover": 90857
+  },
+  {
+    "book": "Computer Graphics: Principles and Practice.",
+    "author": "Foley, James D",
+    "subject": "GFX",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 599,
+    "cover": 8421967
+  },
+  {
+    "book": "Computer Networking: A Top Down Approach Featuring the Internet 3rd Ed.",
+    "author": "Kurose, James F",
+    "subject": "NET",
+    "category": "Textbook",
+    "edition": 3,
+    "total": 2,
+    "available": 2,
+    "price": 575,
+    "cover": 193126
+  },
+  {
+    "book": "Computer Networks.",
+    "author": "Tanenbaum, Andrew S",
+    "subject": "NET",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 225,
+    "cover": 9378629
+  },
+  {
+    "book": "Computer Networks: A Systems Approach .",
+    "author": "Peterson, Larry L",
+    "subject": "NET",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 487.5,
+    "cover": 1881505
+  },
+  {
+    "book": "Computer Organisation and Design.",
+    "author": "Chaudhuri, Pal P",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 350
+  },
+  {
+    "book": "Computer Organization .",
+    "author": "Hamacher, V Carl",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 362,
+    "cover": 62648
+  },
+  {
+    "book": "Computer Organization and Architecture: Designing Performance.",
+    "author": "Stallings, William",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 250,
+    "cover": 15613564
+  },
+  {
+    "book": "Computer Programming in C",
+    "author": "Rajaraman, V",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 150,
+    "cover": 4884572
+  },
+  {
+    "book": "Computer System Architecturte.",
+    "author": "Mano, Morris M",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 195
+  },
+  {
+    "book": "Computer Systems Organization and Architecture.",
+    "author": "Carpinelli, John D",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 295,
+    "cover": 135363
+  },
+  {
+    "book": "Concepts of Programming Languages 4th Ed.",
+    "author": "Sebesta, Robert W",
+    "subject": "PLC",
+    "category": "Textbook",
+    "edition": 4,
+    "total": 1,
+    "available": 1,
+    "price": 325,
+    "cover": 193656
+  },
+  {
+    "book": "Creating a Winning e Business.",
+    "author": "Napier, A Albert",
+    "subject": "WEB",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 395,
+    "cover": 395304
+  },
+  {
+    "book": "Cryptography and Network Security: Principles and Practices.",
+    "author": "Stallings, William",
+    "subject": "SEC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 225,
+    "cover": 8513352
+  },
+  {
+    "book": "Data and Computer Communications 8the Ed.",
+    "author": "Stallings, William",
+    "subject": "NET",
+    "category": "Textbook",
+    "edition": 8,
+    "total": 2,
+    "available": 2,
+    "price": 699
+  },
+  {
+    "book": "Data Communications and Networking 2nd Ed.",
+    "author": "Forouzan, Behrouz A",
+    "subject": "NET",
+    "category": "Textbook",
+    "edition": 2,
+    "total": 2,
+    "available": 2,
+    "price": 387,
+    "cover": 1084050
+  },
+  {
+    "book": "Data Communications Computer Networks and Open Systems.",
+    "author": "Halsall, Fred",
+    "subject": "NET",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 375,
+    "cover": 3973194
+  },
+  {
+    "book": "Data Networks 2nd Ed.",
+    "author": "Bertsekas, Dimitri",
+    "subject": "NET",
+    "category": "Textbook",
+    "edition": 2,
+    "total": 2,
+    "available": 2,
+    "price": 340,
+    "cover": 89275
+  },
+  {
+    "book": "Data Structures and Algorithms.",
+    "author": "Aho, Alfred V",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 535,
+    "cover": 134008
+  },
+  {
+    "book": "Database System Concepts 6th Ed.",
+    "author": "Silberschatz, Abraham",
+    "subject": "DB",
+    "category": "Textbook",
+    "edition": 6,
+    "total": 1,
+    "available": 1,
+    "price": 852.8,
+    "cover": 54871
+  },
+  {
+    "book": "Design of the Unix Operating System.",
+    "author": "Bach, Maurice J",
+    "subject": "OS",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 195,
+    "cover": 975279
+  },
+  {
+    "book": "Digital Computer Electronics.",
+    "author": "Malvino, Aibert Paul",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 265,
+    "cover": 15486
+  },
+  {
+    "book": "Embedded System Design: A Unified Hardware/ Software Introduction.",
+    "author": "Vahid, Frank",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 389
+  },
+  {
+    "book": "Embedded Systems Design",
+    "author": "Bailey, Oliver",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 299,
+    "cover": 1401004
+  },
+  {
+    "book": "Embedded Systems: Architecture, Programming and Design.",
+    "author": "Kamal, Raj",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 275,
+    "cover": 1088213
+  },
+  {
+    "book": "Embedded/real-Time Systems: Concepts, Design and Programming.",
+    "author": "Prasad, K V K K",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 549
+  },
+  {
+    "book": "Exploring Word 2002.",
+    "author": "Bahl, Ragahav",
+    "subject": "GEN",
+    "category": "Self-study guide",
+    "total": 1,
+    "available": 1,
+    "price": 115,
+    "cover": 1105366
+  },
+  {
+    "book": "First Course in Computers.",
+    "author": "Saxena, Sanjay",
+    "subject": "GEN",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 200,
+    "cover": 357987
+  },
+  {
+    "book": "Fundamentals of Computers.",
+    "author": "Rajaraman, V",
+    "subject": "GEN",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 125,
+    "cover": 14052913
+  },
+  {
+    "book": "Fundamentals of Database Systems .",
+    "author": "Elmasri, Ramez",
+    "subject": "DB",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 175,
+    "cover": 3943051
+  },
+  {
+    "book": "Fundamentals of Object, Oriented Design in UML",
+    "author": "Page-Jones, Meilir",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 295,
+    "cover": 135782
+  },
+  {
+    "book": "Fundamentals of Software Engineering.",
+    "author": "Mall, Rajib",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 125,
+    "cover": 4884220
+  },
+  {
+    "book": "Fundamentals of Software Engineering.",
+    "author": "Ghezzi, Carlo",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 195,
+    "cover": 92131
+  },
+  {
+    "book": "How to Do Everything With the Internet.",
+    "author": "Jones, Dennis",
+    "subject": "WEB",
+    "category": "Self-study guide",
+    "total": 1,
+    "available": 1,
+    "price": 325,
+    "cover": 6446738
+  },
+  {
+    "book": "How to Pass Data Interpretation Tests.",
+    "author": "Bryon, Mike",
+    "subject": "GEN",
+    "category": "Problems & practice",
+    "total": 1,
+    "available": 1,
+    "price": 175,
+    "cover": 9439570
+  },
+  {
+    "book": "Information Theory and Coding.",
+    "author": "Chitode, J S",
+    "subject": "TOC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 250,
+    "cover": 8652214
+  },
+  {
+    "book": "Integrated Approach to Software Engineering 2nd Ed.",
+    "author": "Jalote, Pankaj",
+    "subject": "SE",
+    "category": "Textbook",
+    "edition": 2,
+    "total": 1,
+    "available": 1,
+    "price": 275,
+    "cover": 1192981
+  },
+  {
+    "book": "Intel Microprocessors 8086/8088, 80186/80188, 80286, 80386, 80486, Pentium and Pentium Processor …",
+    "author": "Brey, Barry B",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 350,
+    "cover": 83751
+  },
+  {
+    "book": "Internet Cryptography",
+    "author": "Smith, Richard E",
+    "subject": "SEC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 250,
+    "cover": 136616
+  },
+  {
+    "book": "Internet for Dummies 7th Ed.",
+    "author": "Levine, John R",
+    "subject": "WEB",
+    "category": "Self-study guide",
+    "edition": 7,
+    "total": 1,
+    "available": 1,
+    "price": 199,
+    "cover": 10934135
+  },
+  {
+    "book": "Internet With Webpage/website Design Bible.",
+    "author": "Underdahl, Brian",
+    "subject": "WEB",
+    "category": "Reference",
+    "total": 1,
+    "available": 1,
+    "price": 399
+  },
+  {
+    "book": "Internetworking With TCP/IP Vol, 1: Principles Protocols and Architectures Ed.4",
+    "author": "Comer, Douglas E",
+    "subject": "NET",
+    "category": "Textbook",
+    "edition": 4,
+    "total": 1,
+    "available": 1,
+    "price": 350,
+    "cover": 81441
+  },
+  {
+    "book": "Introduction to Algorithms .",
+    "author": "Cormen, Thomas H",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 425,
+    "cover": 2341462
+  },
+  {
+    "book": "Introduction to Automata Theory, Languages and Computation.",
+    "author": "Hopcroft, John E",
+    "subject": "TOC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 475,
+    "cover": 134856
+  },
+  {
+    "book": "Introduction to Computers.",
+    "author": "Norton, Peter",
+    "subject": "GEN",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 350,
+    "cover": 7884827
+  },
+  {
+    "book": "Introduction to Formal Languages and Automata.",
+    "author": "Linz, Peter",
+    "subject": "TOC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 275,
+    "cover": 516946
+  },
+  {
+    "book": "Introduction to Languages and the Theory of Computation 3rd Ed.",
+    "author": "Martin, John C",
+    "subject": "TOC",
+    "category": "Textbook",
+    "edition": 3,
+    "total": 2,
+    "available": 2,
+    "price": 225,
+    "cover": 54693
+  },
+  {
+    "book": "Java Programming: A Practical Approach.",
+    "author": "Xavier, C",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 510
+  },
+  {
+    "book": "Linux: The Complete Reference 6th Ed.",
+    "author": "Petersen, Richard",
+    "subject": "OS",
+    "category": "Reference",
+    "edition": 6,
+    "total": 2,
+    "available": 2,
+    "price": 625,
+    "cover": 8573957
+  },
+  {
+    "book": "LISP 3rd Ed.",
+    "author": "Winston, P H",
+    "subject": "PLC",
+    "category": "Textbook",
+    "edition": 3,
+    "total": 2,
+    "available": 2,
+    "price": 635,
+    "cover": 134066
+  },
+  {
+    "book": "Managing Software Projects",
+    "author": "Tsui, Frank",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 325,
+    "cover": 1435989
+  },
+  {
+    "book": "Micro Controllers and Aplications.",
+    "author": "Kalpthi, Ramani",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 415
+  },
+  {
+    "book": "Micro Processors and Interfacing Programming and Hardware.",
+    "author": "Hall, Douglas V",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 300
+  },
+  {
+    "book": "Microcomputer Systems:The 8086/8088 Family Architecture, Programming and Design.",
+    "author": "Liu, Yu Cheng",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 195,
+    "cover": 8351826
+  },
+  {
+    "book": "Microcontroller Idea Book Circuits, Programs and Applications.",
+    "author": "Axelson, Jan",
+    "subject": "MCU",
+    "category": "Reference",
+    "total": 1,
+    "available": 1,
+    "price": 150
+  },
+  {
+    "book": "Microcontrollers: Architecture, Programming, Interfacing and System Design.",
+    "author": "Kamal, Raj",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 499
+  },
+  {
+    "book": "Microcontrollers: Theory and Applications.",
+    "author": "Deshmukh, Ajay V",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 235,
+    "cover": 1114826
+  },
+  {
+    "book": "Microprocessor and Its Applications.",
+    "author": "Godse, A P",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 375,
+    "cover": 5249762
+  },
+  {
+    "book": "Microprocessor, Architecture, Programming and Applications With the 8085.",
+    "author": "Gaonkar, Ramesh",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 360,
+    "cover": 3807360
+  },
+  {
+    "book": "Microprocessors, Interfacing and Applications.",
+    "author": "Singh, Renu",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 200,
+    "cover": 8763088
+  },
+  {
+    "book": "Modern Information Retrieval.",
+    "author": "Yates, Baeza-Ricardo",
+    "subject": "DB",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 410,
+    "cover": 134667
+  },
+  {
+    "book": "Modern Operating Systems.",
+    "author": "Tanenbaum, Andrew S",
+    "subject": "OS",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 450,
+    "cover": 9378721
+  },
+  {
+    "book": "Multimedia: Computing, Communications and Applications.",
+    "author": "Steinmetz, Ralf",
+    "subject": "GFX",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 395,
+    "cover": 8697475
+  },
+  {
+    "book": "Object Oriented Analysis and Design With Applications 2nd Ed.",
+    "author": "Booch, Grady",
+    "subject": "SE",
+    "category": "Textbook",
+    "edition": 2,
+    "total": 1,
+    "available": 1,
+    "price": 450,
+    "cover": 581987
+  },
+  {
+    "book": "Object Oriented Programming in C++ 3rd Ed.",
+    "author": "Lafore, Robert",
+    "subject": "PRG",
+    "category": "Textbook",
+    "edition": 3,
+    "total": 2,
+    "available": 2,
+    "price": 450,
+    "cover": 410805
+  },
+  {
+    "book": "Object Oriented Programming With C++.",
+    "author": "Balagurusamy, E",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 165,
+    "cover": 10420384
+  },
+  {
+    "book": "Office XP Bible",
+    "author": "Willett, Edward C",
+    "subject": "GEN",
+    "category": "Reference",
+    "total": 2,
+    "available": 2,
+    "price": 399,
+    "cover": 8336204
+  },
+  {
+    "book": "Operating System Concepts.",
+    "author": "Silberschatz, Abraham",
+    "subject": "OS",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 492,
+    "cover": 302591
+  },
+  {
+    "book": "Operating System Principles 7th Ed.",
+    "author": "Silberschatz, Abraham",
+    "subject": "OS",
+    "category": "Textbook",
+    "edition": 7,
+    "total": 1,
+    "available": 1,
+    "price": 413,
+    "cover": 10793396
+  },
+  {
+    "book": "Operating Systems .",
+    "author": "Nutt, Gary",
+    "subject": "OS",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 699,
+    "cover": 581901
+  },
+  {
+    "book": "Oracle 8i",
+    "author": "Couchman,Jason S",
+    "subject": "DB",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 475
+  },
+  {
+    "book": "PC Upgrade and Repair Black Book.",
+    "author": "Gilster, Ron",
+    "subject": "GEN",
+    "category": "Reference",
+    "total": 2,
+    "available": 2,
+    "price": 399
+  },
+  {
+    "book": "Principles of Database Systems.",
+    "author": "Ullman, Jeffrey O",
+    "subject": "DB",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 320,
+    "cover": 4398960
+  },
+  {
+    "book": "Problem Solving Using C",
+    "author": "Rajaram, R",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 80,
+    "cover": 3731004
+  },
+  {
+    "book": "Programming in Ansi C.",
+    "author": "Balagurusamy, E",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 190,
+    "cover": 12597885
+  },
+  {
+    "book": "Programming Languages: Concepts and Constructs .",
+    "author": "Sethi, Ravi",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 365,
+    "cover": 2334801
+  },
+  {
+    "book": "Programming Languages: Paradigm and Practice.",
+    "author": "Appleby, Doris",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 195,
+    "cover": 4943817
+  },
+  {
+    "book": "Programming the World Wide Web",
+    "author": "Sebesta, Robert W",
+    "subject": "WEB",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 560,
+    "cover": 193524
+  },
+  {
+    "book": "Programming With C.",
+    "author": "Venugopal, K R",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 180,
+    "cover": 10420384
+  },
+  {
+    "book": "Programming With C++",
+    "author": "Ravichandran, D",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 199,
+    "cover": 10420384
+  },
+  {
+    "book": "Programming With C.",
+    "author": "Gottfried, Byron",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 245,
+    "cover": 56176
+  },
+  {
+    "book": "Programming With Java: A Primer 4th Ed.",
+    "author": "Balagurusamy, E",
+    "subject": "PRG",
+    "category": "Textbook",
+    "edition": 4,
+    "total": 2,
+    "available": 2,
+    "price": 680,
+    "cover": 10487733
+  },
+  {
+    "book": "Projects Using C: With Concepts and Algorithms",
+    "author": "Varalakshmi, P V N",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 460
+  },
+  {
+    "book": "PROLOG: Programming for Artificial Intelligence.",
+    "author": "Bratko, Ivan",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 799,
+    "cover": 134686
+  },
+  {
+    "book": "Randomized Algorithms.",
+    "author": "Motwani, Rajeev",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 395,
+    "cover": 341664
+  },
+  {
+    "book": "Real Time Systems Design and Analysis",
+    "author": "Laplante, Phillip A",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 275,
+    "cover": 8713573
+  },
+  {
+    "book": "Sams Teach Yourself C in 21 Days.",
+    "author": "Aitken, Peter",
+    "subject": "PRG",
+    "category": "Self-study guide",
+    "total": 1,
+    "available": 1,
+    "price": 225,
+    "cover": 410559
+  },
+  {
+    "book": "Software Architecture: Perspectives on an Emerging Discipline.",
+    "author": "Shaw, Mary",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 195,
+    "cover": 88307
+  },
+  {
+    "book": "Software Engineering.",
+    "author": "Sommerville, Ian",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 375,
+    "cover": 3973371
+  },
+  {
+    "book": "Software Project Management 2nd Ed.",
+    "author": "Hughes, Bob",
+    "subject": "SE",
+    "category": "Textbook",
+    "edition": 2,
+    "total": 1,
+    "available": 1,
+    "price": 285,
+    "cover": 8720847
+  },
+  {
+    "book": "Software Project Management: A Concise Study.",
+    "author": "Kelkar, S A",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 125
+  },
+  {
+    "book": "Systems Programming and Operating Systems 2nd Ed.",
+    "author": "Dhamdhere, D M",
+    "subject": "PLC",
+    "category": "Textbook",
+    "edition": 2,
+    "total": 1,
+    "available": 1,
+    "price": 240,
+    "cover": 11057084
+  },
+  {
+    "book": "TCP/IP Protocol Suite.",
+    "author": "Forouzan, Behrouz A",
+    "subject": "NET",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 585,
+    "cover": 63430
+  },
+  {
+    "book": "Test Your C Skills.",
+    "author": "Kanetkar, Yashavant P",
+    "subject": "PRG",
+    "category": "Problems & practice",
+    "total": 1,
+    "available": 1,
+    "price": 210,
+    "cover": 2268462
+  },
+  {
+    "book": "Testing Computer Software 2nd Ed.",
+    "author": "Kaner, Cem",
+    "subject": "SE",
+    "category": "Textbook",
+    "edition": 2,
+    "total": 1,
+    "available": 1,
+    "price": 295,
+    "cover": 6803833
+  },
+  {
+    "book": "Theory & Problems of Programming With C++ 2nd Ed.",
+    "author": "Hubbard, John R",
+    "subject": "PRG",
+    "category": "Problems & practice",
+    "edition": 2,
+    "total": 2,
+    "available": 2,
+    "price": 175,
+    "cover": 54288
+  },
+  {
+    "book": "Unified Software Development Process.",
+    "author": "Jacobson, Ivar",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 125,
+    "cover": 135253
+  },
+  {
+    "book": "Upgrading and Repairing PCS.",
+    "author": "Mueller, Scott",
+    "subject": "GEN",
+    "category": "Reference",
+    "total": 1,
+    "available": 1,
+    "price": 650,
+    "cover": 554975
+  },
+  {
+    "book": "Upgrading Your PC in Easy Steps",
+    "author": "Austin, Brian",
+    "subject": "GEN",
+    "category": "Self-study guide",
+    "total": 2,
+    "available": 2,
+    "price": 79,
+    "cover": 2015246
+  },
+  {
+    "book": "Visual Basic 6 Database Programming Bible.",
+    "author": "Freeze, Wayne",
+    "subject": "PRG",
+    "category": "Reference",
+    "total": 1,
+    "available": 1,
+    "price": 399,
+    "cover": 521475
+  },
+  {
+    "book": "Visual Basic 6: The Complete Reference.",
+    "author": "Jerke, Noel",
+    "subject": "PRG",
+    "category": "Reference",
+    "total": 1,
+    "available": 1,
+    "price": 395,
+    "cover": 60985
+  },
+  {
+    "book": "Visual Basic. NET Programming.",
+    "author": "Holzner, Steven",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 450,
+    "cover": 1106329
+  },
+  {
+    "book": "Visual C++6 Programming Bible.",
+    "author": "Leinecker, Richard C",
+    "subject": "PRG",
+    "category": "Reference",
+    "total": 1,
+    "available": 1,
+    "price": 499
+  },
+  {
+    "book": "Web Commerce Technology Handbook",
+    "author": "Minoli, Daniel",
+    "subject": "WEB",
+    "category": "Reference",
+    "total": 2,
+    "available": 2,
+    "price": 295,
+    "cover": 54779
+  },
+  {
+    "book": "XML: The Complete Reference.",
+    "author": "Williamson, Heather",
+    "subject": "WEB",
+    "category": "Reference",
+    "total": 1,
+    "available": 1,
+    "price": 795,
+    "cover": 13030911
+  },
+  {
+    "book": "Big Data Analytics",
+    "author": "Ohlhorst, J Frank.",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 695,
+    "cover": 7745391
+  },
+  {
+    "book": "Bioinformatics Methods and Applications",
+    "author": "Rastogi, S C.",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 475,
+    "cover": 13892741
+  },
+  {
+    "book": "Classic Data Structures",
+    "author": "Samanta, Debasis",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 495,
+    "cover": 4884394
+  },
+  {
+    "book": "Computer Graphics",
+    "author": "Donald Hearn",
+    "subject": "GFX",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 875,
+    "cover": 3942030
+  },
+  {
+    "book": "Cryptography and Network Security.",
+    "author": "Forouzan, Behrouz A.",
+    "subject": "SEC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 695,
+    "cover": 5391477
+  },
+  {
+    "book": "Data Mining: Concepts and Techniques..",
+    "author": "Han, Jiawei.",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 565,
+    "cover": 8512164
+  },
+  {
+    "book": "Design Analysis of Algorithms",
+    "author": "Sridhar",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 625,
+    "cover": 12446404
+  },
+  {
+    "book": "Digital Image Processing",
+    "author": "Rafael.C Gonzalez",
+    "subject": "GFX",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 875,
+    "cover": 1109260
+  },
+  {
+    "book": "Distributed Systems, Concepts and Design 3rd Ed.",
+    "author": "George Coulouris",
+    "subject": "OS",
+    "category": "Textbook",
+    "edition": 3,
+    "total": 1,
+    "available": 1,
+    "price": 395,
+    "cover": 1853378
+  },
+  {
+    "book": "Engineering Design A Project Based Introduction",
+    "author": "Dym, Clive",
+    "subject": "GEN",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 529,
+    "cover": 5051037
+  },
+  {
+    "book": "Exploring Engineering",
+    "author": "Kosky, Philip.",
+    "subject": "GEN",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 649,
+    "cover": 8249810
+  },
+  {
+    "book": "Fundamental Concepts of Bioinformatics",
+    "author": "Dan E Krane",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 575,
+    "cover": 581970
+  },
+  {
+    "book": "Object Oriented Systems Development: Using the Unified Modeling Language",
+    "author": "Bahrami, Ali.",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 625,
+    "cover": 2341250
+  },
+  {
+    "book": "Pattern Recognition and Image Analysis.",
+    "author": "Earl Gose",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 619,
+    "cover": 3848124
+  },
+  {
+    "book": "Principles of Management",
+    "author": "P C Tripathi",
+    "subject": "GEN",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 499,
+    "cover": 4450295
+  },
+  {
+    "book": "Principles of Soft Computing 2nd edition",
+    "author": "S N Sivanandam",
+    "subject": "AI",
+    "category": "Textbook",
+    "edition": 2,
+    "total": 1,
+    "available": 1,
+    "price": 699,
+    "cover": 10449226
+  },
+  {
+    "book": "Programming With Java: A Primer",
+    "author": "Balagurusamy, E.",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 450,
+    "cover": 10487733
+  },
+  {
+    "book": "Data Structures Using C",
+    "author": "Reema Thareja",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 560,
+    "cover": 7892607
+  },
+  {
+    "book": "Programming Language Pragmatics",
+    "author": "Scott, Michael L.",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 625,
+    "cover": 784130
+  },
+  {
+    "book": "System Software",
+    "author": "Beck, Leland L.",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 599,
+    "cover": 4192279
+  },
+  {
+    "book": "Computer Fundamentals and Programming in C",
+    "author": "Reema Thareja",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 525,
+    "cover": 7632303
+  },
+  {
+    "book": "Advanced Computer Architecture: Parallelism Scalability Programmability",
+    "author": "Hwang, Kai",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 840,
+    "cover": 54305
+  },
+  {
+    "book": "Introduction to the Design and Analysis of Algorithms",
+    "author": "Levitin, Anany",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 650,
+    "cover": 15613492
+  },
+  {
+    "book": "Elements of Discrete Mathematics: A Computer Oriented Approach",
+    "author": "Liu, C L",
+    "subject": "TOC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 550,
+    "cover": 4456190
+  },
+  {
+    "book": "Microprocessors and Microcontrollers",
+    "author": "Kani, A Nagoor",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 545,
+    "cover": 13296903
+  },
+  {
+    "book": "Computer Networks",
+    "author": "Tanenbaum, Andrew S",
+    "subject": "NET",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 250,
+    "cover": 9378629
+  },
+  {
+    "book": "Artificial Intelligence",
+    "author": "Nilsson Nils J",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 395,
+    "cover": 713178
+  },
+  {
+    "book": "Artificial Intelligence",
+    "author": "Luger, George F",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 799,
+    "cover": 2384072
+  },
+  {
+    "book": "Artificial Intelligence",
+    "author": "Russell, Stuart",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 879,
+    "cover": 92018
+  },
+  {
+    "book": "Big Data And Analytics",
+    "author": "Acharya, Seema",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 589,
+    "cover": 13192001
+  },
+  {
+    "book": "Big Data",
+    "author": "Schmarzo, Bill",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 599,
+    "cover": 8514003
+  },
+  {
+    "book": "Big Data",
+    "author": "Dt Editorial",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 899,
+    "cover": 8054326
+  },
+  {
+    "book": "Compilers",
+    "author": "Aho, Alfred V",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 425,
+    "cover": 134087
+  },
+  {
+    "book": "Computer Algorithms",
+    "author": "Baase, Sara",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 699,
+    "cover": 5419543
+  },
+  {
+    "book": "Cryptography And Network Security",
+    "author": "Stallings William",
+    "subject": "SEC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 225,
+    "cover": 8323038
+  },
+  {
+    "book": "Data Algorithms",
+    "author": "Parsian, Mahmoud",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 1550,
+    "cover": 12422027
+  },
+  {
+    "book": "Data Communications And Networking",
+    "author": "Forouzan, Behrouz A",
+    "subject": "NET",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 425,
+    "cover": 1084050
+  },
+  {
+    "book": "Data Mining- Concepts, Models, Methods, And Algorithms",
+    "author": "Kantardzic, Mehmed",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 629,
+    "cover": 302258
+  },
+  {
+    "book": "Database System Concepts",
+    "author": "Silberschatz, Abraham",
+    "subject": "DB",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 860,
+    "cover": 54871
+  },
+  {
+    "book": "Database Systems Concepts, Designs And Application 2nd Ed",
+    "author": "Singh, Shio Kumar",
+    "subject": "DB",
+    "category": "Textbook",
+    "edition": 2,
+    "total": 1,
+    "available": 1,
+    "price": 450
+  },
+  {
+    "book": "Deep Learning",
+    "author": "Josh Patterson",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 1475,
+    "cover": 8510246
+  },
+  {
+    "book": "Design And Analysis Of Algorithms",
+    "author": "Sridhar, S",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 625,
+    "cover": 12446404
+  },
+  {
+    "book": "Digital Image Processing",
+    "author": "Gonzalez, Rafael C",
+    "subject": "GFX",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 599,
+    "cover": 1109260
+  },
+  {
+    "book": "Distributed Systems",
+    "author": "Tanenbaum, Andrew S",
+    "subject": "OS",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 629,
+    "cover": 9378755
+  },
+  {
+    "book": "Effective Methods For Software Testing",
+    "author": "Perry, William E",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 499,
+    "cover": 300536
+  },
+  {
+    "book": "Fundamentals Of Data Structures In C",
+    "author": "Horowitz Sahni",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 395,
+    "cover": 1672674
+  },
+  {
+    "book": "Fundamentals Of Database Systems",
+    "author": "Elmasri Ramez",
+    "subject": "DB",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 575,
+    "cover": 3943051
+  },
+  {
+    "book": "Fundamentals Of Python",
+    "author": "Lambert, Kenneth A",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 3,
+    "available": 3,
+    "price": 399,
+    "cover": 8509503
+  },
+  {
+    "book": "Fundamentals Of Software Engineering",
+    "author": "Mall, Rajib",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 325,
+    "cover": 4884220
+  },
+  {
+    "book": "Fuzzy Logic With Engineering Applications",
+    "author": "Ross, Timothy j",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 779,
+    "cover": 4946886
+  },
+  {
+    "book": "Information Security And Cyber Laws",
+    "author": "Mishra Amit Kumar",
+    "subject": "SEC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 395,
+    "cover": 13823028
+  },
+  {
+    "book": "Information Security And Cyber Laws",
+    "author": "Sharma Pankaj",
+    "subject": "SEC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 265,
+    "cover": 13823028
+  },
+  {
+    "book": "Information Storage And Reterival",
+    "author": "Korfhage, Robert R",
+    "subject": "DB",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 559
+  },
+  {
+    "book": "Information Theory And Coding",
+    "author": "Goyal Varun",
+    "subject": "TOC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 265,
+    "cover": 8652214
+  },
+  {
+    "book": "Introduction To Algorithms",
+    "author": "Cormen Thomas H",
+    "subject": "ALG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 425,
+    "cover": 2341462
+  },
+  {
+    "book": "Introduction To Computation And Programming Using Python",
+    "author": "Guttag John V",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 395,
+    "cover": 7851275
+  },
+  {
+    "book": "Introduction To Machine Learning",
+    "author": "Alpaydin Ethem",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 625,
+    "cover": 149377
+  },
+  {
+    "book": "Java: The Complete Reference",
+    "author": "Schildt , Herbert",
+    "subject": "PRG",
+    "category": "Reference",
+    "total": 2,
+    "available": 2,
+    "price": 795,
+    "cover": 13660534
+  },
+  {
+    "book": "Mastering C",
+    "author": "Venugopal, K R",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 650,
+    "cover": 12573322
+  },
+  {
+    "book": "Microprocessor And Its Applications",
+    "author": "Godse, A P",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 375,
+    "cover": 5249762
+  },
+  {
+    "book": "Microsoft Office 2000 For Windows For Dummies",
+    "author": "Wang, Wallace",
+    "subject": "GEN",
+    "category": "Self-study guide",
+    "total": 1,
+    "available": 1,
+    "price": 199,
+    "cover": 520294
+  },
+  {
+    "book": "Mobile Computing",
+    "author": "Talukder, Asoke K",
+    "subject": "OS",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 675,
+    "cover": 1081147
+  },
+  {
+    "book": "Object Oriented Programming With C++",
+    "author": "Balagurusamy E",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 385,
+    "cover": 10420384
+  },
+  {
+    "book": "Office Xp For Dummies",
+    "author": "Wang, Wallace",
+    "subject": "GEN",
+    "category": "Self-study guide",
+    "total": 1,
+    "available": 1,
+    "price": 199,
+    "cover": 8029968
+  },
+  {
+    "book": "Pattern Classification",
+    "author": "Duda, Richard O",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 789,
+    "cover": 302188
+  },
+  {
+    "book": "Problem Solving And Programming Concepts",
+    "author": "Sprankle, Maureen",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 699,
+    "cover": 5423476
+  },
+  {
+    "book": "Programing In Ansi C",
+    "author": "Balagurusamy, E",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 310,
+    "cover": 12597885
+  },
+  {
+    "book": "Programming Bitcoin",
+    "author": "Song, Jimmy",
+    "subject": "SEC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 1150,
+    "cover": 8507635
+  },
+  {
+    "book": "Programming In C",
+    "author": "Kamthane, Ashok N",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 419,
+    "cover": 10653298
+  },
+  {
+    "book": "Programming In C",
+    "author": "Gisha, G S",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 250,
+    "cover": 7632303
+  },
+  {
+    "book": "Programming In Prolog",
+    "author": "Clocksin, W F",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 2,
+    "available": 2,
+    "price": 165,
+    "cover": 9297087
+  },
+  {
+    "book": "Programming Language Concepts",
+    "author": "Ghezzi, Carlo",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 559,
+    "cover": 4384083
+  },
+  {
+    "book": "Programming With C",
+    "author": "Gottfried S Byron",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 615,
+    "cover": 56176
+  },
+  {
+    "book": "Programming With C++",
+    "author": "Hubbard John R",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 725,
+    "cover": 56762
+  },
+  {
+    "book": "Python",
+    "author": "Gift, Noah",
+    "subject": "PRG",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 850,
+    "cover": 6672670
+  },
+  {
+    "book": "Research Methodology",
+    "author": "Kothari, C R",
+    "subject": "GEN",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 399,
+    "cover": 8715113
+  },
+  {
+    "book": "Software Architecture",
+    "author": "Taylor, Richard N",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 639,
+    "cover": 10007365
+  },
+  {
+    "book": "Software Engineering",
+    "author": "Aggarwal, K K",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 399,
+    "cover": 11167624
+  },
+  {
+    "book": "Software Engineering:",
+    "author": "Pressman, Roger S",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 899,
+    "cover": 66176
+  },
+  {
+    "book": "Software Testing",
+    "author": "Chauhan, Naresh",
+    "subject": "SE",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 610,
+    "cover": 411112
+  },
+  {
+    "book": "System Software",
+    "author": "Beck, Leland L",
+    "subject": "PLC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 599,
+    "cover": 4192279
+  },
+  {
+    "book": "Theory Of Automata And Computation",
+    "author": "Pandey Adesh Kumar",
+    "subject": "TOC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 295,
+    "cover": 8727191
+  },
+  {
+    "book": "Cloud Computing",
+    "author": "Singh Shailendra Singh",
+    "subject": "OS",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 525,
+    "cover": 8629196
+  },
+  {
+    "book": "Cloud Computing",
+    "author": "Bhowmik Sandeep",
+    "subject": "OS",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 495,
+    "cover": 14382758
+  },
+  {
+    "book": "Microprocessors & Microcontrollers",
+    "author": "Mandal Soumitra Kumar",
+    "subject": "MCU",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 690,
+    "cover": 8596191
+  },
+  {
+    "book": "Operating systems",
+    "author": "Stallings William",
+    "subject": "OS",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 869,
+    "cover": 3887043
+  },
+  {
+    "book": "Digital Design",
+    "author": "Morris Mano M",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 699,
+    "cover": 83869
+  },
+  {
+    "book": "Computer Fundamentals",
+    "author": "Anita Goel",
+    "subject": "GEN",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 475,
+    "cover": 15117873
+  },
+  {
+    "book": "Computer Organization",
+    "author": "Carl Hamacher",
+    "subject": "ARC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 595,
+    "cover": 62648
+  },
+  {
+    "book": "Machine Learning",
+    "author": "Prerna Sharma Mann",
+    "subject": "AI",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 140,
+    "cover": 9388208
+  },
+  {
+    "book": "Cryptography And Network Security",
+    "author": "Atul Kahate",
+    "subject": "SEC",
+    "category": "Textbook",
+    "total": 1,
+    "available": 1,
+    "price": 585,
+    "cover": 8323038
+  }
 ]

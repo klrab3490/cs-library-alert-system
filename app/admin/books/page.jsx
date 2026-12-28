@@ -12,11 +12,8 @@ import { Copies, Empty, PageHeader, Spine, Spinner, useToast } from "@components
 
 const PAGE = 20;
 
-const key = (b) => `${displayTitle(b.book)}|${b.author}`.toLowerCase().replace(/\s+/g, " ").trim();
-const STARTER = new Map(starter.map((b) => [key(b), b]));
-
-// Books imported before subjects existed, which the department list can tag.
-const untagged = (items) => items.filter((b) => !b.subject && STARTER.has(key(b)));
+// Books whose subject is only mapped from the department list, not yet saved.
+const untagged = (items) => items.filter((b) => b.inferred);
 
 const BooksPage = () => {
     const toast = useToast();
@@ -60,11 +57,11 @@ const BooksPage = () => {
         try {
             const batch = writeBatch(db);
             for (const b of toTag) {
-                const { subject, category, edition } = STARTER.get(key(b));
-                batch.update(doc(db, "Books", b.id), { subject, category, ...(edition && { edition }) });
+                const { subject, category, edition, cover } = b;
+                batch.update(doc(db, "Books", b.id), { subject, category, ...(edition && { edition }), ...(cover && { cover }) });
             }
             await batch.commit();
-            toast(`Sorted ${toTag.length} books by subject`);
+            toast(`Saved subjects for ${toTag.length} books`);
         } catch (err) {
             toast(errorMessage(err), "error");
         } finally {
@@ -91,11 +88,11 @@ const BooksPage = () => {
             {toTag.length > 0 && (
                 <div className="notice">
                     <p>
-                        <strong>{toTag.length} books don’t have a subject yet.</strong> Students can’t find them with the subject filters.
-                        Fill in subject, type and edition from the department book list.
+                        <strong>{toTag.length} books get their subject from the department book list.</strong> Students already see these subjects.
+                        Save them to the books so they stay put if the list changes.
                     </p>
                     <button type="button" className="btn btn-primary btn-sm" onClick={tagBooks} disabled={busy === "tag"}>
-                        {busy === "tag" ? "Sorting…" : `Sort ${toTag.length} books`}
+                        {busy === "tag" ? "Saving…" : `Save ${toTag.length} subjects`}
                     </button>
                 </div>
             )}
