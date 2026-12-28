@@ -86,8 +86,7 @@
     "category": "Textbook",
     "total": 1,
     "available": 1,
-    "price": 320,
-    "cover": 14325593
+    "price": 320
   },
   {
     "book": "Advanced Microprocessors and Peripherals.",
