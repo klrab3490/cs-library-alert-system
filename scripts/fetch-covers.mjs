@@ -8,6 +8,9 @@ const FILE = new URL("../lib/book-data.json", import.meta.url);
 const force = process.argv.includes("--force");
 const books = JSON.parse(await readFile(FILE, "utf8"));
 
+// Open Library ids that exist but show a blank cover.
+const BLANK = new Set([14325593]);
+
 const clean = (t) => String(t).replace(/[\s.:]+$/, "").replace(/\b\d+(st|nd|rd|th)\s+ed(ition)?\b.*$/i, "").trim();
 const surname = (a) => String(a || "").split(",")[0].trim();
 const words = (s) => new Set(String(s).toLowerCase().match(/[a-z0-9]+/g) || []);
@@ -38,12 +41,12 @@ for (const b of books) {
     const title = clean(b.book);
     let docs = await search({ title, author: surname(b.author) });
     if (!docs.some((d) => d.cover_i)) docs = await search({ title });
-    let best = docs.filter((d) => d.cover_i && overlap(title, d.title) >= 0.6)[0];
+    let best = docs.filter((d) => d.cover_i && !BLANK.has(d.cover_i) && overlap(title, d.title) >= 0.6)[0];
     // Long subtitles often differ: try the main title, but only together with the author.
     const main = title.split(/[:(]|\s-\s|- /)[0].trim();
     if (!best && main !== title && words(main).size >= 2) {
         const byAuthor = await search({ title: main, author: surname(b.author) });
-        best = byAuthor.filter((d) => d.cover_i && overlap(main, d.title) >= 0.8)[0];
+        best = byAuthor.filter((d) => d.cover_i && !BLANK.has(d.cover_i) && overlap(main, d.title) >= 0.8)[0];
     }
     if (best) { b.cover = best.cover_i; found++; } else { delete b.cover; missing.push(title); }
     process.stdout.write(best ? "." : "x");
