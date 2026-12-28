@@ -1,45 +1,47 @@
-'use client';
+"use client";
 
-import Wishlist from '@components/Wishlist';
-import { auth, db } from '@lib/firebase.config';
-import { onAuthStateChanged } from 'firebase/auth';
-import { collection, onSnapshot } from 'firebase/firestore';
-import { useEffect, useState } from 'react';
+import Link from "next/link";
+import { useCollection } from "@lib/library";
+import useBookActions from "@components/useBookActions";
+import { BookRow, Empty, PageHeader, Spinner } from "@components/ui";
 
-const page = () => {
-    const [userID,setuserID] = useState("");
-    const [wishlistBookNo,setwishlistBookNo] = useState("");
-
-    useEffect(() => {
-        const unsubscribeUser = onAuthStateChanged(auth, async (user) => {
-            if (user) {
-                setuserID(user.uid);
-            } else {
-                setuserID("");
-            }
-        });
-
-        const wishlistBook = onSnapshot(collection(db,"Wishlist",userID),(snapShot3) => {
-            snapShot3.docs.forEach((doc) => {
-                const array = doc.data();
-                const a=array.books.length;
-                setwishlistBookNo(a);
-            });
-        },(error) => {console.log(error)});
-
-        return () => {
-            unsubscribeUser();
-            wishlistBook();
-        }
-    },[]);
-
+const WishlistPage = () => {
+    const { items: books, loading } = useCollection("Books");
+    const actions = useBookActions();
+    const list = books.filter((b) => actions.wishlistIds.includes(b.id));
 
     return (
-        <div className='flex-center'>
-            {wishlistBookNo === 0 ? (alert("No books in wishlist")) : (null)}
-            <Wishlist />
-        </div>
-    )
+        <>
+            <PageHeader title="Wishlist">Books you’ve saved for later. Borrow one here when a copy is on the shelf.</PageHeader>
+
+            {loading || actions.loading ? (
+                <Spinner />
+            ) : list.length === 0 ? (
+                <Empty title="Your wishlist is empty">
+                    Save books from the catalogue to keep track of them.
+                    <div><Link href="/users" className="btn btn-primary">Browse the catalogue</Link></div>
+                </Empty>
+            ) : (
+                <ul className="book-list">
+                    {list.map((book) => {
+                        const busy = actions.pending === book.id;
+                        const has = actions.borrowedIds.includes(book.id);
+                        const out = Number(book.available) <= 0;
+                        return (
+                            <BookRow key={book.id} book={book}>
+                                {!has && (
+                                    <button type="button" className="btn btn-primary btn-sm" onClick={() => actions.borrowFromWishlist(book)} disabled={busy || out} title={out ? "No copies on the shelf" : undefined}>
+                                        Borrow
+                                    </button>
+                                )}
+                                <button type="button" className="btn btn-ghost btn-sm" onClick={() => actions.unsave(book)} disabled={busy}>Remove</button>
+                            </BookRow>
+                        );
+                    })}
+                </ul>
+            )}
+        </>
+    );
 };
 
-export default page;
+export default WishlistPage;

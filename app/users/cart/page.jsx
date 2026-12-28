@@ -1,44 +1,39 @@
-'use client';
+"use client";
 
-import Cart from "@components/Cart";
-import { auth, db } from '@lib/firebase.config';
-import { onAuthStateChanged } from 'firebase/auth';
-import { collection, onSnapshot } from 'firebase/firestore';
-import { useEffect, useState } from 'react';
+import Link from "next/link";
+import { useCollection } from "@lib/library";
+import useBookActions from "@components/useBookActions";
+import { BookRow, Empty, PageHeader, Spinner } from "@components/ui";
 
-const page = () => {
-    const [userID,setuserID] = useState("");
-    const [borrowedBookNo,setborrowedBookNo] = useState("");
+const BorrowedPage = () => {
+    const { items: books, loading } = useCollection("Books");
+    const actions = useBookActions();
+    const list = books.filter((b) => actions.borrowedIds.includes(b.id));
 
-    useEffect(() => {
-        const unsubscribeUser = onAuthStateChanged(auth, async (user) => {
-            if (user) {
-                setuserID(user.uid);
-            } else {
-                setuserID("");
-            }
-        });
-
-        const borrowedBook = onSnapshot(collection(db,"Cart",userID),(snapShot3) => {
-            snapShot3.docs.forEach((doc) => {
-                const arr = doc.data();
-                const b=arr.books.length;
-                setborrowedBookNo(b);
-            });
-        },(error) => {console.log(error)});
-
-        return () => {          
-            unsubscribeUser();
-            borrowedBook();
-        }
-    },[]);
-    
     return (
-        <div className="flex-center">
-            {borrowedBookNo === 0 ? (alert("No books in cart")) : (null)}
-            <Cart />
-        </div>
-    )
+        <>
+            <PageHeader title="Borrowed">Books you have out right now. Return a book here once you’ve handed it back.</PageHeader>
+
+            {loading || actions.loading ? (
+                <Spinner />
+            ) : list.length === 0 ? (
+                <Empty title="You haven't borrowed any books">
+                    Find a book with a copy on the shelf and borrow it from the catalogue.
+                    <div><Link href="/users" className="btn btn-primary">Browse the catalogue</Link></div>
+                </Empty>
+            ) : (
+                <ul className="book-list">
+                    {list.map((book) => (
+                        <BookRow key={book.id} book={book}>
+                            <button type="button" className="btn btn-secondary btn-sm" onClick={() => actions.giveBack(book)} disabled={actions.pending === book.id}>
+                                Return
+                            </button>
+                        </BookRow>
+                    ))}
+                </ul>
+            )}
+        </>
+    );
 };
 
-export default page;
+export default BorrowedPage;
