@@ -38,5 +38,5 @@ next-env.d.ts
 # secrets (never commit)
 .env
 .env.*
-!.env_sample
+!.env_example
 client_secret_*.json
