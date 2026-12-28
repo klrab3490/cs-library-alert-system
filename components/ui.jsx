@@ -1,7 +1,8 @@
 "use client";
 
 import { createContext, useCallback, useContext, useRef, useState } from "react";
-import { spineColor } from "@lib/library";
+import { MdBookmark, MdBookmarkBorder } from "react-icons/md";
+import { areaColor, displayTitle, ordinal, subjectOf } from "@lib/catalogue";
 
 /* ---------- Toasts ---------- */
 
@@ -56,18 +57,64 @@ export function Copies({ available = 0, total }) {
     );
 }
 
-/* ---------- Book row (index card with a spine edge) ---------- */
+/* ---------- Book row: a spine with its subject sticker ---------- */
 
-export function BookRow({ book, children }) {
+// The coloured spine shows the subject's area; the sticker carries the subject code.
+export function Spine({ book, small }) {
+    const subject = subjectOf(book);
     return (
-        <li className="book-row" style={{ "--spine": spineColor(book.book || book.id) }}>
+        <span className={small ? "spine-tag spine-tag-sm" : "spine-tag"} style={{ "--spine": areaColor(book) }} title={subject.name}>
+            <span aria-hidden="true">{subject.code}</span>
+        </span>
+    );
+}
+
+export function BookMeta({ book }) {
+    const subject = subjectOf(book);
+    return (
+        <p className="book-meta">
+            <span className="book-author">{book.author || "Unknown author"}</span>
+            <span className="book-facts">
+                <span>{subject.name}</span>
+                {book.category && book.category !== "Textbook" && <span>{book.category}</span>}
+                {book.edition ? <span>{ordinal(book.edition)} edition</span> : null}
+            </span>
+        </p>
+    );
+}
+
+export function BookRow({ book, note, children }) {
+    return (
+        <li className="book-row">
+            <Spine book={book} />
             <div className="book-row-main">
-                <h3 className="book-title">{book.book || "Untitled"}</h3>
-                <p className="book-author">{book.author || "Unknown author"}</p>
+                <h3 className="book-title">{displayTitle(book.book)}</h3>
+                <BookMeta book={book} />
+            </div>
+            <div className="book-row-stock">
                 <Copies available={book.available} total={book.total} />
+                {note && <span className="book-note">{note}</span>}
             </div>
             {children && <div className="book-row-actions">{children}</div>}
         </li>
+    );
+}
+
+/* ---------- Wishlist toggle ---------- */
+
+export function SaveButton({ saved, busy, onSave, onUnsave }) {
+    return (
+        <button
+            type="button"
+            className={saved ? "icon-btn icon-btn-on" : "icon-btn"}
+            onClick={saved ? onUnsave : onSave}
+            disabled={busy}
+            aria-pressed={saved}
+            aria-label={saved ? "Saved to your wishlist" : "Save to wishlist"}
+            title={saved ? "Remove from wishlist" : "Save to wishlist"}
+        >
+            {saved ? <MdBookmark size={20} /> : <MdBookmarkBorder size={20} />}
+        </button>
     );
 }
 

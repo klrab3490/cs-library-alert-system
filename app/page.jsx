@@ -3,19 +3,20 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
-import { useCurrentUser, spineColor } from "@lib/library";
+import { useCurrentUser } from "@lib/library";
+import { areaColor } from "@lib/catalogue";
 
 // Real titles from the department collection, for the shelf illustration.
 const SHELF = [
-    { title: "Operating System Concepts", h: 92 },
-    { title: "Computer Networks", h: 78 },
-    { title: "Introduction to Algorithms", h: 100 },
-    { title: "Database System Concepts", h: 86 },
-    { title: "Compilers", h: 70 },
-    { title: "8051 Microcontroller", h: 82 },
-    { title: "Digital Design", h: 74 },
-    { title: "Discrete Mathematics", h: 90 },
-    { title: "Computer Architecture", h: 80, lean: true },
+    { title: "Operating System Concepts", subject: "OS", h: 92 },
+    { title: "Computer Networks", subject: "NET", h: 78 },
+    { title: "Introduction to Algorithms", subject: "ALG", h: 100 },
+    { title: "Database System Concepts", subject: "DB", h: 86 },
+    { title: "Compilers", subject: "PLC", h: 70 },
+    { title: "8051 Microcontroller", subject: "MCU", h: 82 },
+    { title: "Software Engineering", subject: "SE", h: 74 },
+    { title: "Discrete Mathematics", subject: "TOC", h: 90 },
+    { title: "Computer Architecture", subject: "ARC", h: 80, lean: true },
 ];
 
 const Home = () => {
@@ -49,12 +50,13 @@ const Home = () => {
                             className={b.lean ? "spine spine-lean" : "spine"}
                             style={{
                                 height: `${b.h}%`,
-                                background: spineColor(b.title),
+                                background: areaColor(b),
                                 animationDelay: `${i * 60}ms`,
                                 maxWidth: b.lean ? 44 : 56,
                             }}
                         >
                             <span>{b.title}</span>
+                            <b>{b.subject}</b>
                         </div>
                     ))}
                 </div>
@@ -63,7 +65,7 @@ const Home = () => {
             <section className="how" aria-label="What you can do">
                 <div>
                     <h2>Search the catalogue</h2>
-                    <p>Find any book in the department collection by title and see how many copies are in.</p>
+                    <p>Search by title or author, or browse by subject, and see how many copies are on the shelf.</p>
                 </div>
                 <div>
                     <h2>Borrow a copy</h2>
