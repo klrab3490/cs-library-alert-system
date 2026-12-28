@@ -8,7 +8,8 @@ export const metadata = {
 };
 
 const RootLayout = ({ children }) => (
-    <html lang="en">
+    // Browser extensions often add attributes to <html> before React hydrates.
+    <html lang="en" suppressHydrationWarning>
         <body>
             <ToastProvider>
                 <Nav />
