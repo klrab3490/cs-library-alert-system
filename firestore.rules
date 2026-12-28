@@ -1,0 +1,74 @@
+rules_version = '2';
+
+// CS Library: students read the catalogue and manage their own lists;
+// librarians (Users/{uid}.usertype == "Admin") manage books and people.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function isAdmin() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/Users/$(request.auth.uid))
+        && get(/databases/$(database)/documents/Users/$(request.auth.uid)).data.usertype == "Admin";
+    }
+
+    function onlyChanges(keys) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys);
+    }
+
+    // Profiles: { name, email, usertype, timeStamp }
+    match /Users/{uid} {
+      allow read: if isSelf(uid) || isAdmin();
+      // Self sign-up always starts as a student; librarians can create any role.
+      allow create: if isAdmin()
+        || (isSelf(uid) && request.resource.data.usertype == "User");
+      // People can rename themselves but never change their own role.
+      allow update: if isAdmin()
+        || (isSelf(uid) && !("usertype" in request.resource.data.diff(resource.data).affectedKeys()));
+      allow delete: if isAdmin();
+    }
+
+    // Catalogue: { book, author, total, available, price, borrowedby[] }
+    match /Books/{bookId} {
+      allow read: if signedIn();
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin() || borrowOrReturn();
+
+      // A student borrowing or returning moves `available` by exactly one,
+      // stays within 0..total, and only adds or removes their own uid.
+      function borrowOrReturn() {
+        let before = resource.data.get("available", 0);
+        let after = request.resource.data.available;
+        let total = resource.data.get("total", before + 1);
+        let was = resource.data.get("borrowedby", []);
+        let now = request.resource.data.get("borrowedby", []);
+        return signedIn()
+          && onlyChanges(["available", "borrowedby"])
+          && after is int
+          && after >= 0 && after <= total
+          && (
+            (after == before - 1 && now.toSet() == was.toSet().union([request.auth.uid].toSet()))
+            || (after == before + 1 && now.toSet() == was.toSet().difference([request.auth.uid].toSet()))
+          );
+      }
+    }
+
+    // Borrowed books and wishlists: { books[] } keyed by the student's uid.
+    match /Cart/{uid} {
+      allow read: if isSelf(uid) || isAdmin();
+      allow write: if isSelf(uid);
+    }
+
+    match /Wishlist/{uid} {
+      allow read: if isSelf(uid) || isAdmin();
+      allow write: if isSelf(uid);
+    }
+  }
+}
