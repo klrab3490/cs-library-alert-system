@@ -1,14 +1,16 @@
-import Provider from '@components/Provider';
-import 'styles/styles.modules.css';
-import AdminNav from '@components/AdminNav';
+"use client";
 
-const AdminLayout = ({ children }) => {
-    return (
-        <Provider>
-            <AdminNav />
-            <section className=''>{children}</section>
-        </Provider>
-    )
-};
+import { MdOutlineSpaceDashboard, MdOutlineLibraryBooks, MdOutlinePeopleAlt } from "react-icons/md";
+import AreaShell from "@components/AreaShell";
+
+const tabs = [
+    { href: "/admin", label: "Overview", icon: <MdOutlineSpaceDashboard size={18} aria-hidden="true" /> },
+    { href: "/admin/books", label: "Books", icon: <MdOutlineLibraryBooks size={18} aria-hidden="true" /> },
+    { href: "/admin/users", label: "People", icon: <MdOutlinePeopleAlt size={18} aria-hidden="true" /> },
+];
+
+const AdminLayout = ({ children }) => (
+    <AreaShell role="Admin" tabs={tabs}>{children}</AreaShell>
+);
 
 export default AdminLayout;

@@ -1,75 +1,84 @@
-'use client';
+"use client";
 
-import { auth, db } from '@lib/firebase.config';
-import { createUserWithEmailAndPassword } from 'firebase/auth';
-import { doc, serverTimestamp, setDoc } from 'firebase/firestore';
-import { useRouter } from 'next/navigation';
-import { useState } from 'react';
-import { ImUserPlus } from "react-icons/im";
+import Link from "next/link";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { getApps, initializeApp } from "firebase/app";
+import { createUserWithEmailAndPassword, getAuth, signOut } from "firebase/auth";
+import { doc, serverTimestamp, setDoc } from "firebase/firestore";
+import { db, firebaseConfig } from "@lib/firebase.config";
+import { errorMessage } from "@lib/library";
+import { Field, PageHeader, useToast } from "@components/ui";
 
-const page = () => {
-  const [data,setData] = useState({});
-  const router = useRouter();
-
-  const userInputs = [
-    {id:"name", label:"Name : ", type:"text", placeholder:"Enter Full Name"}, 
-    {id:"email", label:"Email ID : ", type:"email", placeholder:"Enter Email ID"}, 
-    {id:"password", label:"Password : ", type:"password", placeholder:"Enter Password"}, 
-    {id:"usertype", label:"User Type : ", type:"text", placeholder:"Admin / User"}, 
-  ];
-
-  const handleInputs = (e) => {
-    e.preventDefault();
-    const id = e.target.id;
-    const value = e.target.value;
-    setData({...data, [id]:value})
-  };
-
-  // console.log(data);
-
-  const handleAdd = async(e) => {
-    e.preventDefault();
-    try {
-      const result = await createUserWithEmailAndPassword(auth,data.email,data.password);
-      await setDoc(doc(db,"Users",result.user.uid),{
-        ...data,
-        timeStamp: serverTimestamp()
-      });
-      router.push("/admin/users");
-    } catch (error) { 
-      console.log(error);
-    }
-  }
-
-  return (
-    <div className="new">
-      <div className="newContainer">
-        <div className="top flex">
-          <h1 className='h1 justify-center text-center'> Add New User </h1>
-        </div>
-        <div className="bottom">
-          <div className="left flex-center">
-            <ImUserPlus size={100} className='' />
-          </div>
-          <div className="right">
-            <form onSubmit={handleAdd}>
-              <div className="form">
-                {userInputs.map((input) => (
-                  <div className="formInput" key={input.id}>
-                    <label className='label'>{input.label}</label>
-                    <input className='input' id={input.id} type={input.type} placeholder={input.placeholder} onChange={handleInputs} />
-                </div>
-                ))}
-              </div>
-              <div className="p-2 flex-center">
-                <button type='submit' className='button' > Send </button>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+// A second Firebase app, so creating an account doesn't sign the librarian out.
+const secondaryAuth = () => {
+    const app = getApps().find((a) => a.name === "account-creator") || initializeApp(firebaseConfig, "account-creator");
+    return getAuth(app);
 };
 
-export default page;
+const AddPersonPage = () => {
+    const router = useRouter();
+    const toast = useToast();
+    const [form, setForm] = useState({ name: "", email: "", password: "", usertype: "User" });
+    const [error, setError] = useState("");
+    const [busy, setBusy] = useState(false);
+
+    const set = (key) => (e) => setForm({ ...form, [key]: e.target.value });
+
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        setError("");
+        setBusy(true);
+        try {
+            const creator = secondaryAuth();
+            const { user } = await createUserWithEmailAndPassword(creator, form.email.trim(), form.password);
+            await setDoc(doc(db, "Users", user.uid), {
+                name: form.name.trim(),
+                email: form.email.trim(),
+                usertype: form.usertype,
+                timeStamp: serverTimestamp(),
+            });
+            await signOut(creator);
+            toast(`Added ${form.name.trim() || form.email.trim()}`);
+            router.push("/admin/users");
+        } catch (err) {
+            setError(errorMessage(err));
+            setBusy(false);
+        }
+    };
+
+    return (
+        <>
+            <PageHeader title="Add a person">Create an account for a student or another librarian. Share the password with them directly.</PageHeader>
+
+            <form className="panel form-grid form-grid-2 narrow" onSubmit={handleSubmit}>
+                <div className="span-2">
+                    <Field label="Full name" id="name">
+                        <input id="name" className="input" required value={form.name} onChange={set("name")} />
+                    </Field>
+                </div>
+                <Field label="Email" id="email">
+                    <input id="email" className="input" type="email" required value={form.email} onChange={set("email")} />
+                </Field>
+                <Field label="Temporary password" id="password" hint="At least 6 characters.">
+                    <input id="password" className="input" type="text" autoComplete="off" minLength={6} required value={form.password} onChange={set("password")} />
+                </Field>
+                <div className="span-2">
+                    <Field label="Role" id="usertype" hint="Librarians can manage books and people.">
+                        <select id="usertype" className="select" value={form.usertype} onChange={set("usertype")}>
+                            <option value="User">Student</option>
+                            <option value="Admin">Librarian</option>
+                        </select>
+                    </Field>
+                </div>
+                {error && <p className="form-error span-2" role="alert">{error}</p>}
+                <div className="form-actions span-2">
+                    <Link href="/admin/users" className="btn btn-ghost">Cancel</Link>
+                    <button type="submit" className="btn btn-primary" disabled={busy}>{busy ? "Adding…" : "Add person"}</button>
+                </div>
+            </form>
+        </>
+    );
+};
+
+export default AddPersonPage;
