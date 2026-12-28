@@ -12,9 +12,9 @@ const UserLayout = ({ children }) => {
     const borrowed = useShelf("Cart", user?.uid);
 
     const tabs = [
-        { href: "/users", label: "Catalogue", icon: <MdOutlineManageSearch size={18} aria-hidden="true" /> },
-        { href: "/users/wishlist", label: <>Wishlist <Count n={wishlist.ids.length} /></>, icon: <MdOutlineBookmarkBorder size={18} aria-hidden="true" /> },
-        { href: "/users/cart", label: <>Borrowed <Count n={borrowed.ids.length} /></>, icon: <MdOutlineMenuBook size={18} aria-hidden="true" /> },
+        { href: "/catalogue", label: "Catalogue", icon: <MdOutlineManageSearch size={18} aria-hidden="true" /> },
+        { href: "/wishlist", label: <>Wishlist <Count n={wishlist.ids.length} /></>, icon: <MdOutlineBookmarkBorder size={18} aria-hidden="true" /> },
+        { href: "/borrowed", label: <>Borrowed <Count n={borrowed.ids.length} /></>, icon: <MdOutlineMenuBook size={18} aria-hidden="true" /> },
     ];
 
     return <AreaShell role="User" tabs={tabs}>{children}</AreaShell>;

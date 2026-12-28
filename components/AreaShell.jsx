@@ -16,7 +16,7 @@ const AreaShell = ({ role, tabs, children }) => {
     useEffect(() => {
         if (loading) return;
         if (!user) router.replace("/login");
-        else if (role === "Admin" && userRole !== "Admin") router.replace("/users");
+        else if (role === "Admin" && userRole !== "Admin") router.replace("/catalogue");
         else if (role === "User" && userRole === "Admin") router.replace("/admin");
     }, [loading, user, userRole, role, router]);
 
