@@ -329,7 +329,7 @@
   "price": 265
  },
  {
-  "book": "Embedded System Design: A Unified Hardware\/ Software Introduction.",
+  "book": "Embedded System Design: A Unified Hardware/ Software Introduction.",
   "author": "Vahid, Frank",
   "total": 2,
   "available": 2,
@@ -350,7 +350,7 @@
   "price": 275
  },
  {
-  "book": "Embedded\/real-Time Systems: Concepts, Design and Programming.",
+  "book": "Embedded/real-Time Systems: Concepts, Design and Programming.",
   "author": "Prasad, K V K K",
   "total": 2,
   "available": 2,
@@ -434,7 +434,7 @@
   "price": 275
  },
  {
-  "book": "Intel Microprocessors 8086\/8088, 80186\/80188, 80286, 80386, 80486, Pentium and Pentium Processor …",
+  "book": "Intel Microprocessors 8086/8088, 80186/80188, 80286, 80386, 80486, Pentium and Pentium Processor …",
   "author": "Brey, Barry B",
   "total": 1,
   "available": 1,
@@ -455,14 +455,14 @@
   "price": 199
  },
  {
-  "book": "Internet With Webpage\/website Design Bible.",
+  "book": "Internet With Webpage/website Design Bible.",
   "author": "Underdahl, Brian",
   "total": 1,
   "available": 1,
   "price": 399
  },
  {
-  "book": "Internetworking With TCP\/IP Vol, 1: Principles Protocols and Architectures Ed.4",
+  "book": "Internetworking With TCP/IP Vol, 1: Principles Protocols and Architectures Ed.4",
   "author": "Comer, Douglas E",
   "total": 1,
   "available": 1,
@@ -546,7 +546,7 @@
   "price": 300
  },
  {
-  "book": "Microcomputer Systems:The 8086\/8088 Family Architecture, Programming and Design.",
+  "book": "Microcomputer Systems:The 8086/8088 Family Architecture, Programming and Design.",
   "author": "Liu, Yu Cheng",
   "total": 2,
   "available": 2,
@@ -819,7 +819,7 @@
   "price": 240
  },
  {
-  "book": "TCP\/IP Protocol Suite.",
+  "book": "TCP/IP Protocol Suite.",
   "author": "Forouzan, Behrouz A",
   "total": 2,
   "available": 2,
@@ -1545,9 +1545,5 @@
   "total": 1,
   "available": 1,
   "price": 585
- },
- {
-  "total": 304,
-  "available": 304
  }
 ]
