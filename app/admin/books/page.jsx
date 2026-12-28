@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { FiSearch } from "react-icons/fi";
-import { deleteDoc, doc } from "firebase/firestore";
+import { collection, deleteDoc, doc, serverTimestamp, writeBatch } from "firebase/firestore";
+import starter from "@lib/book-data.json";
 import { db } from "@lib/firebase.config";
 import { errorMessage, spineColor, useCollection } from "@lib/library";
 import { Copies, Empty, PageHeader, Spinner, useToast } from "@components/ui";
@@ -26,6 +27,26 @@ const BooksPage = () => {
     const pages = Math.max(1, Math.ceil(rows.length / PAGE));
     const current = Math.min(page, pages - 1);
     const visible = rows.slice(current * PAGE, current * PAGE + PAGE);
+
+    const [importing, setImporting] = useState(false);
+
+    // Loads the department's book list into an empty catalogue.
+    const importStarter = async () => {
+        if (!window.confirm(`Import ${starter.length} titles from the department book list?`)) return;
+        setImporting(true);
+        try {
+            const batch = writeBatch(db);
+            for (const b of starter) {
+                batch.set(doc(collection(db, "Books")), { ...b, borrowedby: [], timeStamp: serverTimestamp() });
+            }
+            await batch.commit();
+            toast(`Imported ${starter.length} titles`);
+        } catch (err) {
+            toast(errorMessage(err), "error");
+        } finally {
+            setImporting(false);
+        }
+    };
 
     const remove = async (book) => {
         if (!window.confirm(`Delete “${book.book}” from the catalogue? This can't be undone.`)) return;
@@ -53,7 +74,17 @@ const BooksPage = () => {
                 <Spinner />
             ) : rows.length === 0 ? (
                 <Empty title={query ? `Nothing matches “${query}”` : "The catalogue is empty"}>
-                    {query ? "Try a shorter search." : <Link href="/admin/books/addbook" className="btn btn-primary">Add the first book</Link>}
+                    {query ? "Try a shorter search." : (
+                        <>
+                            Import the department’s book list to get started, or add books one at a time.
+                            <div className="flex flex-wrap justify-center gap-3">
+                                <button type="button" className="btn btn-primary" onClick={importStarter} disabled={importing}>
+                                    {importing ? "Importing…" : `Import ${starter.length} titles`}
+                                </button>
+                                <Link href="/admin/books/addbook" className="btn btn-secondary">Add a book</Link>
+                            </div>
+                        </>
+                    )}
                 </Empty>
             ) : (
                 <>
